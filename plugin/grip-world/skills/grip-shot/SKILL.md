@@ -17,10 +17,10 @@ subject, use it and do not re-derive.
 
 ## Step 2: the look of Grip
 
-Every shot shares one look. Read `film/grip-look.md` if it exists and follow
-it. If it does not exist yet, ask the user to set the look once (palette,
-lenses, lighting, era texture, aspect ratio) and offer to write that file,
-because a look chosen per shot will not cut together.
+Every shot shares one look. Read `film/grip-look.md` and follow it; its
+last section gives the line to append to every prompt. If the file is
+missing from the Project, stop and ask for it rather than choosing a look
+per shot, because shots with different looks will not cut together.
 
 Whatever the look, these are fixed by the world:
 
