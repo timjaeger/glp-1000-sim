@@ -52,6 +52,7 @@ Ohio cross-dock, with the patience and plainness of American indie drama.
 - **Lenses.** Wide to normal, 24 to 40 mm equivalent, close to the subject.
   Long lenses only for the moments the film wants distance: Dana watching
   Trey lift from across the floor; Loretta seen from the clinic car park.
+  December in Ohio: dark at 5:40, dark again by the drive to the clinic.
 - **Movement.** Handheld or shoulder, breathing, never shaky for its own
   sake. Slow pushes on sticks for the kiosk screen, the dynamometer
   readout, the pill cap. No drones, no gimbal glides, no crane.
@@ -63,7 +64,7 @@ Ohio cross-dock, with the patience and plainness of American indie drama.
   before dialogue. Hands get their own close-ups: on the bar, on the
   dynamometer, on the pill cap, on the wheel.
 - **Aspect ratio.** 2.39:1. The hub floor is horizontal; the exoskeletons
-  and the robots line up in it; a lone unsuited body breaks it.
+  and the robots line up in it; the one unsuited body breaks it.
 
 ## Sound, for the clips that carry it
 
@@ -74,15 +75,16 @@ sparse and low.
 
 ## Bodies, which the look must respect
 
-- Suited roster workers: narrow at the shoulder, soft at the arm, upright
-  only because the exoskeleton holds them so. Costume: soft grey
+- Suited roster workers, ten of the eleven: narrow at the shoulder, soft at
+  the arm, upright only because the exoskeleton holds them so. Costume: soft grey
   exoskeleton over hi-vis.
-- Trey and Nia: broad, callused, unsuited, moving freely, sweating. Costume:
-  hi-vis over a t-shirt, nothing else.
-- Dana: crosses from the first silhouette toward the second across June to
-  December. The look tracks it in frame, not in dialogue.
-- Loretta: 84, thin, the forward stoop of a long-term user; by December,
-  straighter.
+- Trey: broad, callused, unsuited, moving freely, sweating. Costume: hi-vis
+  over a t-shirt, nothing else.
+- Dana: crosses from the first silhouette toward the second in one day,
+  suited at 5:40, suitless by 17:20. The look tracks it in frame, not in
+  dialogue.
+- Loretta: 84, thin, the forward stoop of a long-term user; chin up on the
+  clinic bench.
 
 ## What the look never does
 

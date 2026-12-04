@@ -28,9 +28,9 @@ Whatever the look, these are fixed by the world:
   cars, no neon, no chrome. The strangeness is in bodies, pharmacies,
   clinics and warehouse floors.
 - Bodies carry class. The suited roster workers at the hub are soft-armed
-  and narrow at the shoulder inside soft grey exoskeletons. Trey and Nia are
-  broad, callused, unsuited. Dana crosses from one to the other across the
-  film. Loretta is 84, thin, with the forward stoop of a long-term user.
+  and narrow at the shoulder inside soft grey exoskeletons. Trey is broad,
+  callused, unsuited. Dana crosses from one to the other in the one day the
+  film covers. Loretta is 84, thin, with the forward stoop of a long-term user.
 - The hub floor is run by humanoid robots that never slow, never look, and
   route around people. They are indifference, not menace.
 - Props that exist: the pharmacy kiosk with a badge scanner and a green,
@@ -40,8 +40,8 @@ Whatever the look, these are fixed by the world:
   shelf next to condoms; protein bowls priced by the gram; a weekend
   "holiday menu"; the breakroom screen with the steadiness column; the
   exoskeleton rack.
-- Setting: Groveport, Ohio, June to December 2036. A cross-dock at
-  Rickenbacker. Alum Creek Drive. A clinic. A kitchen table.
+- Setting: Groveport, Ohio, one day, the December 2036 checkpoint day. A
+  cross-dock at Rickenbacker. Alum Creek Drive. A clinic. A kitchen table.
 
 ## Step 3: build the prompt
 
@@ -65,8 +65,8 @@ Rules:
 ## Step 4: Elements, so faces and places hold
 
 Before the first character shot, search the user's Higgsfield Elements
-(`elements_search`) for Dana, Loretta, Eli, Marisol, Trey, Nia, the hub
-floor and the clinic trailer. Reuse any that exist by embedding
+(`elements_search`) for Dana, Loretta, Eli, Marisol, Trey, the hub floor
+and the clinic trailer. Reuse any that exist by embedding
 `<<<element_id>>>` in the prompt. If none exists, generate a clean
 reference frame first (neutral light, three-quarter view), confirm it with
 the user, then create the Element with `elements_create` (category
