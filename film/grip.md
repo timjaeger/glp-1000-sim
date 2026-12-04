@@ -5,16 +5,19 @@ It may add to the world, never contradict it.
 
 ## Setting
 
-- Groveport, Ohio, autumn to December 2036. A cross-dock at Rickenbacker.
-  The film runs ninety days and ends on the December checkpoint day. The
-  January 2036 premium guidance is in force, so coverage at the hub carries
-  a surcharge of up to 30% for workers who miss the gate.
+- Groveport, Ohio, June to December 2036. A cross-dock at Rickenbacker. The
+  film opens on the June checkpoint day and ends on the December one, a full
+  six-month cycle. The January 2036 premium guidance is in force, so coverage
+  at the hub carries a surcharge of up to 30% for workers who miss the gate.
+  The opening day is sketched in film/grip-day.md.
 - The hub's floors are run by humanoid robots. Eleven humans in soft
   exoskeletons handle exceptions. The breakroom screen shows the steadiness
-  column live. The hub is cutting the human roster from eleven to six.
-  Checkpoint day is roster day.
+  column live. The hub is cutting the human roster from eleven to six
+  because four new robot units arrive that week. Checkpoint day is roster
+  day: the cut is decided on the June checkpoint day, six names by 18:00,
+  from a steadiness column Dana can override with a logged reason.
 - The dose-logging rollout has reached the hub's pharmacy at the start of
-  the film. Around day 50 the hub pharmacy makes logging caps mandatory on
+  the film. In September the hub pharmacy makes logging caps mandatory on
   every fill, so from then on the gate can see doses, not only fills.
 - The hub issues a soft exoskeleton to every human on the roster. A worker
   may decline to wear it by signing a waiver, the way the plan lets a worker
@@ -37,15 +40,15 @@ It may add to the world, never contradict it.
   anything a robot leaves behind. In the wider world their bodies read as
   good insurance; at the hub they are the two least covered people in the
   building. They are what living looks like, and the column cannot score it.
-- Dana crosses from one to the other. She starts suited, soft, and green on
-  the kiosk. Around day 60 she signs the exoskeleton waiver and hangs her
-  suit on the rack. From then on she carries her own weight, badly at first,
-  and the column marks her down for it while her arms change.
+- Dana crosses from one to the other. She starts suited, soft, and amber on
+  the kiosk. On the June checkpoint day she hangs her suit on the rack and
+  signs the waiver the next morning. From then on she carries her own weight,
+  badly at first, and the column marks her down for it while her arms change.
 
 ## The story in one line
 
-Dana stops taking the pill to find out who she is without it, in the ninety
-days before a form asks her why.
+Dana stops taking the pill to find out who she is without it, in the six
+months before a form asks her why.
 
 ## People
 
@@ -53,14 +56,15 @@ days before a form asks her why.
   start she is on the daily pill and skips it on weekends; her fills still
   count as adherent, because the gate measures fills and kiosk weights, not
   doses. She is three pounds short of the weight her plan wants at the
-  December checkpoint. Watching her mother come back to life on a forced
-  pause, she stops the pill entirely and stays off it through the checkpoint.
-  Across the ninety days: hunger returns, then anger, grief, taste, loud
+  December checkpoint. On the June checkpoint day she overrides the roster
+  to keep Trey, leaves her exoskeleton on the rack, and throws her pills out
+  the car window on the way to collect her mother from the clinic. She stays
+  off through December. Across the six months: hunger returns, then anger, grief, taste, loud
   music, laughing with her son. She regains weight. She starts lifting at
   night on the hub floor with Trey. She dates a man who is on the drug, and
   the mismatch plays out over one dinner. She puts the real logging cap on
-  her bottle and never opens it. Her steadiness score falls while her lift
-  capacity rises. Around day 75 the plan's portal sends her a mid-cycle
+  her next bottle and never opens it. Her steadiness score falls while her
+  lift capacity rises. In November the plan's portal sends her a mid-cycle
   warning: doses below threshold since the cap, weight out of band. She buys
   a restart pack and carries it for a week without using it. On checkpoint
   day the kiosk reads red, her first miss, and the intake form asks
@@ -70,12 +74,14 @@ days before a form asks her why.
   has loved the quiet for four years. At the start she fails the grip and
   chair-stand screen at her six-monthly verification. The alternatives are
   logged resistance training at an older-lifter gym slot or a 90-day pause.
-  She takes the pause, because the gym has a nine-week wait and is a drive
-  away, and Dana cannot take her on roster day. On the pause she eats,
-  laughs, sharpens and is furious about it: she wants the drug back. When
-  the gym slot opens she trains hard, Dana drives her, and at her next screen
-  she does five chair stands and passes. She fills the pen that afternoon
-  and within days is quiet again.
+  She takes the pause, because the gym has a nine-week wait and needs rides
+  Dana cannot promise on roster day. In the heat of it she says she will not
+  go back on, she is done being tested like a horse. The aide will not let
+  her drive herself home; Dana collects her. On the pause she eats, laughs,
+  sharpens, and by September misses the quiet and wants the drug back. When
+  the gym slot opens she trains hard, Dana drives her, and at her December
+  screen she does five chair stands and passes. She fills the pen that
+  afternoon and within days is quiet again.
 - Eli, 10, Dana's son. Has never been on the drug. Not eligible until 12 and
   already asks about it. He watches both women change and says what he sees.
 - Marisol, 50s. Clinic nurse at the cross-dock and Dana's friend of six years.
@@ -86,29 +92,36 @@ days before a form asks her why.
   re-certifications.
 - Trey, 26. Loader. Off by choice, and lifts. No exoskeleton, by waiver.
   Gives "no reason" on the intake form every six months and pays the
-  surcharge. He shows Dana the hub's dead hours and trains her. Near the end he is cut from the roster: adherence
-  zero, and the steadiness column does not read how much he lifts. The
-  displacement stipend is conditioned the same way coverage is, so he gets
-  nothing.
+  surcharge. His output is the highest on the floor; the column reads his
+  adherence as zero and labels him "inconsistent", ninth of eleven. Dana's
+  override on roster day keeps him. He shows Dana the hub's dead hours,
+  where he and Nia have bolted a bar to the floor behind the charging bays,
+  and trains her.
 - Nia, 31. Exceptions handler, the other waiver. Off the drug since a bone
   pause at 28 that she never came back from, and glad of it. Lifts with Trey.
-  Loud at the table. She survives the roster cut because her output carries
-  her even against the score, which is the one hole in the column.
+  Loud at the table. She survives the roster cut on output alone, without an
+  override, which is the one hole in the column.
 
 ## Fixed beats
 
-- Day 1: Dana skips a Monday. Nothing happens.
-- Day 3: hunger. Her first weekday meal from a weekend "holiday menu", alone,
-  finished.
-- Days 10 to 30: anger at a robot that will not stop, then at Eli, then tears
-  in the car. Loretta loud at dinner, demanding her drug back.
-- Day 50: mandatory logging caps. Trey offers a spoofed cap; Marisol offers
-  the pill. Dana fits the real cap and does not open it.
-- Day 60: Dana signs the exoskeleton waiver and hangs her suit on the rack.
-  First shift carrying her own weight.
-- Days 50 to 75: the dating profile, listed "off", no scan-verified badge. The
-  dinner. Loretta's gym intake; Dana drives.
-- Day 75: the portal warning. The restart pack bought and carried.
-- Last fifteen days: Trey cut. Loretta passes her screen and goes back on.
-- Checkpoint day: red; the form; the reason unseen. Sunday dinner: Loretta
-  quiet, Eli loud, Dana eating, the cap on the counter not blinking.
+- June checkpoint day (film/grip-day.md): amber at the kiosk, three pounds
+  short. The roster banner. Trey "inconsistent". The whole sub at lunch. Trey
+  under the bar behind the charging bays. The clinic call: Loretta fails,
+  takes the pause, says she will not go back on, cannot drive herself home.
+  Dana's arithmetic by the kiosk. The override: Trey into the six, reason
+  "output". The exoskeleton hung on the rack. The pills out the car window on
+  Alum Creek. Loretta on the clinic bench: "Where's your suit?"
+- First weeks: nothing happens, then hunger. The first weekday meal from a
+  weekend "holiday menu", alone, finished.
+- July: anger at a robot that will not stop, then at Eli, then tears in the
+  car. Loretta loud at dinner.
+- September: mandatory logging caps. Trey offers a spoofed cap; Marisol offers
+  the pill. Dana fits the real cap and does not open it. Loretta's pause ends
+  and she wants the drug back; her gym slot opens; Dana drives her.
+- October: the dating profile, listed "off", no scan-verified badge. The
+  dinner.
+- November: the portal warning. The restart pack bought and carried.
+- December checkpoint day: Loretta passes her screen and goes back on. Dana
+  red at the kiosk, her first miss; the form; the reason unseen. Sunday
+  dinner: Loretta quiet, Eli loud, Dana eating, the cap on the counter not
+  blinking.
