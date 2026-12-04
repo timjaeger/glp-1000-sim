@@ -10,7 +10,7 @@ institutions and scenes only, never statistics.
 | Employer coverage | 64% of employers, gated by weight loss and tenure | 37%, "earned coverage" with a six-month checkpoint | L3's share. Import the six-month checkpoint as the form the gate takes. |
 | Blunting | Mainstream complaint ("the grey"), dose holidays, "weekend mode" | Sold as a feature by Quiet | L3's status. Import the brand name: L3's largest calm brand is Quiet. |
 | Being off the drug | 32.3% of adults on it | The dominant norm; intake forms ask for a reason | Import the norm, scoped to covered workplaces. No L2 survey figures. |
-| Children | No new approvals; adolescent bone warnings, pause letters | Wegovy approved for ages 6 to 11 | OPEN — Tim to decide |
+| Children | No new approvals; adolescent bone warnings, pause letters | Wegovy approved for ages 6 to 11 | L3. No approval under 12; specialist-care use exists and slowed after the 2035 bone readout. Children 12 and over may appear on the drug or on bone pauses, as L3 shows. |
 | Muscle-sparing drug (bimagrumab) | Unfiled until 2037 | On the market | L3 |
 | Gray market | 8.9M users, pressed tablets | About 22M, compounded vials | L3's scale. Informal vials may appear in scenes. |
 | 30% premium guidance | Issued January 2036 | In place since 2027 | L3 |
