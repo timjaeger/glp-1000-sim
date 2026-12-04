@@ -58,7 +58,15 @@ runs/                   stepN/<lineage>/<run_id>.json (written by generate + jud
 runs/spend_ledger.json  every batch submitted, ever, with estimate and actual cost
 lineage.md              human-readable ancestry of every surviving world
 report/                 final per-lineage dossiers (written by report)
+merged/                 rulings.md and L4.md: a hand-ruled merge of two finalists (L3 base, L2 donor)
+film/                   grip.md: the film's characters and setting (story facts only)
+bible/                  grip/<people|places|things|scenes>/: accepted /world entries
+.claude/                world-oracle and continuity-judge agents; /world and /merge-world skills
 ```
+
+`merged/L4.md` is a hand-ruled merge of two finalists and was not selected by the simulation.
+`sim.py report` deletes any markdown in `report/` it did not write, so the merged world lives in
+`merged/`, never in `report/`. Nothing under `merged/`, `film/`, `bible/` or `.claude/` calls the API.
 
 ## Working style
 

@@ -62,6 +62,11 @@ world/           surviving world states per step      (generated)
 runs/            every sampled future with its scores  (generated)
 lineage.md       ancestry of the surviving worlds      (generated)
 report/          final dossiers                        (generated)
+merged/          hand-ruled merge of two finalists     (authored)
+film/            characters and setting of the film    (authored)
+bible/           accepted world-bible entries          (authored)
 ```
+
+`merged/L4.md` is a hand-ruled merge of two finalists and was not selected by the simulation.
 
 A project of [FTRWRLDS](https://ftrwrlds.com) · Tim Jaeger
