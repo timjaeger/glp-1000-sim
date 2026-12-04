@@ -16,6 +16,31 @@ It may add to the world, never contradict it.
 - The dose-logging rollout has reached the hub's pharmacy at the start of
   the film. Around day 50 the hub pharmacy makes logging caps mandatory on
   every fill, so from then on the gate can see doses, not only fills.
+- The hub issues a soft exoskeleton to every human on the roster. A worker
+  may decline to wear it by signing a waiver, the way the plan lets a worker
+  decline the drug by giving a reason. Both cost steadiness. Nine of the
+  eleven wear the suit; two have signed the waiver.
+
+## Two bodies on the floor
+
+- The suited. Nine workers, all on the drug and covered. Narrow shoulders,
+  soft arms, the suit doing the lifting and logging how much. Their assist
+  levels climb quarter by quarter as the drug takes muscle, and the
+  steadiness column reads the climb. They move to the suit's rhythm, eat
+  protein bowls by the gram at the same table, talk little, and are home by
+  seven. They are the compliant body the plan pays for, and it is getting
+  weaker in a way only the suit can see.
+- The unsuited. Trey and Nia, off the drug, no suit, paying the surcharge
+  and the score for both. Broad shoulders, calluses, loud, hungry, first to
+  the Friday "holiday menu" that they do not need a holiday for. They lift
+  for real, on the floor and after it, and their output beats the suits on
+  anything a robot leaves behind. In the wider world their bodies read as
+  good insurance; at the hub they are the two least covered people in the
+  building. They are what living looks like, and the column cannot score it.
+- Dana crosses from one to the other. She starts suited, soft, and green on
+  the kiosk. Around day 60 she signs the exoskeleton waiver and hangs her
+  suit on the rack. From then on she carries her own weight, badly at first,
+  and the column marks her down for it while her arms change.
 
 ## The story in one line
 
@@ -59,12 +84,16 @@ days before a form asks her why.
   she watches Dana's number climb, says nothing, then says "It's a cap and a
   number. Just take it." Her own grip is quietly going, and she signs her own
   re-certifications.
-- Trey, 26. Loader. Off by choice, and lifts. Gives "no reason" on the intake
-  form every six months and pays the surcharge. He shows Dana the hub's dead
-  hours and trains her. Near the end he is cut from the roster: adherence
+- Trey, 26. Loader. Off by choice, and lifts. No exoskeleton, by waiver.
+  Gives "no reason" on the intake form every six months and pays the
+  surcharge. He shows Dana the hub's dead hours and trains her. Near the end he is cut from the roster: adherence
   zero, and the steadiness column does not read how much he lifts. The
   displacement stipend is conditioned the same way coverage is, so he gets
   nothing.
+- Nia, 31. Exceptions handler, the other waiver. Off the drug since a bone
+  pause at 28 that she never came back from, and glad of it. Lifts with Trey.
+  Loud at the table. She survives the roster cut because her output carries
+  her even against the score, which is the one hole in the column.
 
 ## Fixed beats
 
@@ -75,6 +104,8 @@ days before a form asks her why.
   in the car. Loretta loud at dinner, demanding her drug back.
 - Day 50: mandatory logging caps. Trey offers a spoofed cap; Marisol offers
   the pill. Dana fits the real cap and does not open it.
+- Day 60: Dana signs the exoskeleton waiver and hangs her suit on the rack.
+  First shift carrying her own weight.
 - Days 50 to 75: the dating profile, listed "off", no scan-verified badge. The
   dinner. Loretta's gym intake; Dana drives.
 - Day 75: the portal warning. The restart pack bought and carried.
