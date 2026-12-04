@@ -21,6 +21,18 @@ film/grip-day.md; the look is in film/grip-look.md.
   every fill comes with a logging cap, so this is the last checkpoint at
   which the gate sees fills and not doses. Restart packs sit on the pharmacy
   shelf by the door.
+- How the plan prices the two of them. Being on the drug and in band is the
+  cheap tier: the plan reads a filled prescription and an in-band kiosk
+  weight as low risk, and the worker's premium is discounted for it. Trey
+  opted out of that tier at hiring and has paid the flat non-user surcharge
+  ever since; he has no gate to miss, because he is not on the plan's drug
+  benefit at all. Dana is on it. A red at the kiosk means one of three
+  things to the plan: she is skipping doses, or the drug has stopped working
+  for her, or something else is wrong, and any of the three makes her a
+  liability by BMI. So a first miss raises her premium, up to the 30% cap,
+  and a second miss drops her from the drug tier altogether, after which she
+  pays Trey's surcharge and gets nothing for it. That is the cliff Marisol
+  means by "June's the one."
 - The hub issues a soft exoskeleton to every human on the roster. A worker
   may decline it by signing a waiver, the way the plan lets a worker decline
   the drug by giving a reason. Both cost steadiness. Ten of the eleven wear
