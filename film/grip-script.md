@@ -496,8 +496,9 @@ Don't do that for me.
 DANA
 I didn't.
 
-Then, in front of the column and everyone, Dana reaches to her hips and
-unclips the exoskeleton. The actuators release with a sigh. She steps out
+Then, in front of the column and everyone, Dana takes off her jacket,
+drops it on the nearest crate, reaches to her hips and unclips the
+exoskeleton. The actuators release with a sigh. She steps out
 of it, soft-armed, narrow at the shoulder, and it is heavier in her hands
 than she expected, and she carries it to the rack by the door and hangs
 it there like a shed skin.
@@ -645,7 +646,8 @@ drafts 1 and 2 are marked (carried).
    is a placeholder for production to set; nothing in `merged/L4.md` fixes
    it, and the 30% cap bounds it against a base the film never shows.
    (carried)
-3. Dana's "It's two pounds." (draft 3 wording; drafts 1 and 2 had "three") and Marisol's "It's red." (scene 2). (carried)
+3. Dana's "It's two pounds." (reworded in draft 3; drafts 1 and 2 had
+   "three") and Marisol's "It's red." (scene 2). (carried, reworded)
 4. Trey's break lines after the four fixed ones (scene 5): the surcharge,
    "no reason", "costs me less than the pill would", Dana's "Money.", "not
    money", the paper bag folded flat, the weekend question and Dana's "No",
@@ -663,9 +665,10 @@ drafts 1 and 2 are marked (carried).
    waits from the 14:50 call until scene 13; the draft takes the 17:20
    override as the roster going in. No story file sets a shift end.
    (carried)
-9. Marisol flexing her hand (scene 10); Dana's nod and "It is a number"
-   keep ruling 10's money-only reading; the bottle is looked at before the
-   line and not touched after. (carried)
+9. Marisol flexing her right hand (scene 10), and in draft 3 not hiding it,
+   since Dana has caught her in scene 9 and now sees it; Dana's nod and "It
+   is a number" keep ruling 10's money-only reading; the bottle is looked at
+   before the line and not touched after. (carried, changed)
 10. The flag icon travelling upward (scene 11). (carried)
 11. Loretta's car in frame, three spaces from the bench, unidentified by
     make (scene 13). (carried)
@@ -691,8 +694,9 @@ drafts 1 and 2 are marked (carried).
     pounds under 183.4, so 182.3 is still about two pounds over it and Dana
     says "It's two pounds." Marisol's "You skipped the weekend" / "I didn't
     ask what you take" puts grip-day.md's weekend skip into Marisol's
-    mouth; canon says she reads the red before Dana does and does not say
-    she knows why. Dana's "I take it every morning" is true of weekdays and
+    mouth; canon says only that she reads the red before Dana does, so her
+    knowing why is the draft's choice, not a canon constraint. Dana's "I
+    take it every morning" is true of weekdays and
     a lie about the weekend. Added business: the first of the roster
     waiting in the doorway.
 16. **Scene 2, the dynamometer** sits in a cradle in Marisol's trailer and is
@@ -703,12 +707,15 @@ drafts 1 and 2 are marked (carried).
     "The column moves." / "I know what you've been." Carol's nine years is
     the draft's; no story file gives her tenure, and "since there were
     gates" keeps her claim inside L4's timeline, where the six-month gate is
-    late. Canon gives Carol as a lead's favourite who has climbed in assist
+    late; L4 does not date the first gate, so the claim is consistent but
+    unverifiable. Canon gives Carol as a lead's favourite who has climbed in assist
     level and done nothing wrong; the draft shows the climb as a staircase
     on Dana's tablet, from grip-day.md's image. Also added: nobody at the
     lane looking at the wall screen.
 18. **Scene 4, the suit stall.** The woman at station four, one of the
-    eight unnamed, eleventh of eleven in the column, has her suit stop
+    eight unnamed, "in her sixties" (the draft's age, inside L4's over-55
+    population for lift re-certification), eleventh of eleven in the
+    column, has her suit stop
     under a declined crate; Trey takes the load bare-handed; the column
     logs a fault on her row, which drops "from last to further last", and
     output on his, with his ninth unchanged. grip.md says the suited are
@@ -742,7 +749,8 @@ drafts 1 and 2 are marked (carried).
     the slot. I'll drive you", "Then the pause", "You'll gain it back",
     "You'll fall", "Mom, I'm at work", and Loretta's "Nine weeks waiting on
     a slot, and then you driving me to a gym at six in the morning" (the
-    canon wait and the canon rides, in her words), "Not after ninety days.
+    canon wait and the canon rides, in her words; "six in the morning" is
+    the draft's), "Not after ninety days.
     Not ever", "Then I'll gain it back", "Then I'll fall. I'd like to fall
     as myself", "I know where you are." All added. They do not change the
     outcome grip.md fixes: Loretta takes the pause and will not go back on.
@@ -755,8 +763,11 @@ drafts 1 and 2 are marked (carried).
     quietly going, and she signs her own re-certifications", and that Dana
     is her friend of six years. That the lift-capacity re-certification
     includes a grip reading is the draft's addition: grip.md and L4 say
-    "lift-capacity" and no more, and L4's screen rule puts grip strength in
-    the Medicare screen, not in employer re-certification. That Dana
+    "lift-capacity" and no more, and L4 is silent on what the
+    re-certification measures. L4 limits employer lift-capacity
+    re-certification to medicated workers over 55; grip.md gives Marisol as
+    "50s" and on the drug, so for her own re-cert to exist she is 55 or
+    older, which the draft takes as given and does not state. That Dana
     catches her is the draft's. Marisol's lines ("one nurse at this hub",
     "drive to Columbus and pay a stranger", "where it needs to be to keep
     this trailer", "unclipping your battery on my scale") and Dana's
@@ -777,7 +788,9 @@ drafts 1 and 2 are marked (carried).
     hand and walks it to the set-down. The story files end the beat at the
     logged doffing. The column does not score the lift because the suit's
     output log is on the rack and her row is unranked (grip-day.md); her
-    pinned row still takes the doffing timestamp. Carol goes back to "her
+    pinned row still takes the doffing timestamp. "Her arms are not what
+    they were" is the draft's, from grip.md's "soft arms". She takes off her
+    jacket before unclipping the suit and picks it up on the way out. Carol goes back to "her
     station" to finish a shift the draft does not time; no story file sets
     a shift end.
 26. **Scene 12, the notification.** Her phone lights on the seat and she does
@@ -785,7 +798,9 @@ drafts 1 and 2 are marked (carried).
     override "flagged upward", and settles nothing about what the flag
     brings down on her.
 27. **Scene 13.** Loretta: "They'll want it back." Dana: "They've got it."
-    Loretta does not let go of Dana's arm.
+    Loretta takes Dana's arm to stand, then does not need it, and does not
+    let go. One assisted stand on the evening of a failed chair-stand screen
+    claims nothing about her strength.
 28. **Scene 14.** Loretta turns the radio on; "You threw them out." "How do
     you know that?" "You're driving like a person." Loretta's guess is the
     draft's; nothing says she knows about the pills.
