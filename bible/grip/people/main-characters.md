@@ -82,7 +82,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - Today, at her six-monthly verification, she fails the grip and chair-stand screen: three chair stands where five were needed. [canon: grip.md, People]
 - It is her second failure: in June she managed four and passed on appeal with a coach's note; today there is no note, and the refusal has been building for six months. [canon: grip.md, People; Script rulings]
 - The June coach came with a clinic-run connected-dynamometer programme that took her for a few weeks and signed the note; over the summer it stopped taking Medicare patients, and the one thing that worked was taken away. [canon: grip.md, People; Script rulings, 11]
-- That is why there is a note in June and none in December, and why the only training route today is the gym slot nine weeks out. [canon: grip.md, Script rulings, 11]
+- That is why there is a note in June and none in December, and why the only training route open to her today is the older-lifter gym slot nine weeks out. [canon: grip.md, Script rulings, 11]
 - A connected-dynamometer programme is one of L4's two named forms of logged resistance training. [derived] L4's Conditioning or surveillance: "connected dynamometer or gym check-ins".
 - The June failure was reversed on appeal; today's has not been, as of the film's end. [derived] grip.md gives the June appeal and says only that today there is no note; whether an appeal is attempted or open today is not said, so whether today's failure stands for good is not settled.
 - The appeal and the coach's note are grip.md's addition; L4's rule names only the two outcomes of a failed screen, logged resistance training or a 90-day pause. [derived] L4's Conditioning or surveillance describes no appeal step and does not exclude one.
@@ -117,7 +117,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - She means the first line kindly. [canon: grip-day.md, the drive in]
 - "June's the one" means the cliff: the second miss that drops Dana from the drug tier. [canon: grip.md, Setting]
 - "Thirty" is the 30% premium cap: the worst case is a known number, so stop doing arithmetic; the line is about money and nothing else, and Dana hears it that way. [canon: grip.md, People; Script rulings, 2 and 10]
-- The line names the cap outright so that it cannot be heard as the pill cap; the pun is not in the film. [canon: grip.md, Script rulings, 10]
+- The line says the figure and calls it a ceiling, with no "cap" in it, so it cannot be heard as the pill cap; the pun is not in the film. [canon: grip.md, Script rulings, 10]
 - The portal's first-miss figure appears in the same beat as her line, but grip.md ties her "number" only to the cap, not to the portal. [derived] Script rulings 2 and 10 name the 30% cap; Fixed beats puts the portal figure in the same beat and says nothing more.
 - Her own grip is quietly going, and she signs her own re-certifications. [canon: grip.md, People]
 - Some warehouse employers add 'lift capacity' re-certification for medicated workers over 55 after injury claims. [canon: L4, The state (generator's severity 6), Workforce or military]

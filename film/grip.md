@@ -105,8 +105,8 @@ without it.
   does and says "First one's only money. June's the one." Later, by the
   kiosk, "Thirty's the ceiling. It's a number. Just take it." She means the
   30% cap: the worst case is a known number, so stop doing arithmetic. The
-  line is about money and nothing else, and Dana hears it that way. Her own grip is quietly going,
-  and she signs her own re-certifications.
+  line is about money and nothing else, and Dana hears it that way. Her own
+  grip is quietly going, and she signs her own re-certifications.
 - Trey, 26. Loader. Off by choice, and lifts. No exoskeleton, by waiver. He
   never enrolled in the drug coverage; he gives "no reason" on the intake
   form every six months and pays the surcharge tier for it. His output is
@@ -155,12 +155,13 @@ the script, not here.
    the benefit started.
 9. Eli's line, and the film's last: "You're standing different."
 10. Marisol's line is "Thirty's the ceiling. It's a number. Just take it."
-    It names the cap outright so that it cannot be heard as the pill cap;
-    the pun is not in the film.
+    It says the figure and calls it a ceiling, with no "cap" in it, so it
+    cannot be heard as the pill cap; the pun is not in the film.
 11. Loretta's June coach belonged to a clinic-run connected-dynamometer
     programme that stopped taking Medicare patients over the summer. That
     is why there is a note in June and none in December, and why the only
-    training route today is the older-lifter gym slot nine weeks out.
+    training route open to her today is the older-lifter gym slot nine
+    weeks out.
 
 ## Fixed beats, in order
 

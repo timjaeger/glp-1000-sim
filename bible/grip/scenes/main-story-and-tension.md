@@ -66,7 +66,7 @@ By the kiosk Dana does the arithmetic: her 30%, the June cliff, her mother off f
 
 The plan's portal on her phone shows the first-miss premium as a dollar figure, once; it is the only dollar sum the film shows or speaks. [canon: film/grip.md, Fixed beats, in order; Script rulings]
 
-"Thirty" is the 30% cap: the worst case is a known number, so stop doing arithmetic; the line is about money and nothing else, and Dana hears it that way; it names the cap outright so it cannot be heard as the pill cap. [canon: film/grip.md, People; Script rulings, 2 and 10]
+"Thirty" is the 30% cap: the worst case is a known number, so stop doing arithmetic; the line is about money and nothing else, and Dana hears it that way; it says the figure and calls it a ceiling, with no "cap" in it, so it cannot be heard as the pill cap. [canon: film/grip.md, People; Script rulings, 2 and 10]
 
 At 17:20 she overrides the roster to keep Trey, reason "output"; the portal accepts it and flags it upward; she unclips the exoskeleton on the floor and hangs it on the rack, and the hub logs the doffing to the second. [canon: film/grip.md, People; Fixed beats, in order; film/grip-day.md, paragraph 9]
 
@@ -148,9 +148,9 @@ Loretta's pause is the option L4's own ledger attaches regain to, and grip.md se
 
 Today there is no note, so what June's appeal bought her was six months, and the test came back. [derived] People: "In June she managed four and passed on appeal with a coach's note; today there is no note"; the screen is six-monthly (L4, The state).
 
-There is no note because the programme that produced it stopped taking Medicare patients over the summer; the route that worked is closed, and the one left is nine weeks out with rides she would need. [canon: film/grip.md, People; Script rulings, 11]
+There is no note because the programme that produced it stopped taking Medicare patients over the summer; the route that worked is closed to her, and the one left is nine weeks out with rides she would need. [canon: film/grip.md, People; Script rulings, 11]
 
-So the refusal has a cause L4 can hold: a connected-dynamometer programme is one of L4's two forms of logged training, and L4's world is one where prescribed-lifting slots are waited on. [derived] L4's Conditioning or surveillance names "connected dynamometer or gym check-ins"; Thinness and class has Clayton County Medicaid users waiting on prescribed-lifting slots; grip.md supplies the programme's closing to Medicare patients, which L4 does not state and does not exclude.
+So the missing note has a cause L4 can hold: a connected-dynamometer programme is one of L4's two forms of logged training, and L4 makes trainers qualified for older lifters the binding constraint on that training. Her refusal to go back on is grip.md's own and separate: "done being tested like a horse", building for six months. [derived] L4's Conditioning or surveillance names "connected dynamometer or gym check-ins"; Economy, fitness has prescribed-lifting enrolment doubling and trainers for older lifters as the binding constraint; grip.md supplies the programme's dropping of Medicare patients, which L4 does not state and does not exclude, and gives the refusal its own words in People.
 
 Grip is also what is quietly going in Marisol, who signs her own re-certifications. [canon: film/grip.md, People]
 
