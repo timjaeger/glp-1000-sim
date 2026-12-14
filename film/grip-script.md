@@ -35,9 +35,9 @@ The personnel door of the cross-dock, steel, one reader beside it. Dana
 holds the card on her lanyard to the reader. It chirps. The door releases.
 
 Inside the door, a single-wide clinic trailer. Fluorescent light. A floor
-kiosk: scale plate, a screen, a badge reader. A tablet on the desk.
+kiosk: scale plate, a screen, a badge reader. Marisol's tablet on the desk.
 
-MARISOL, 50s, in scrubs under a fleece, is already reading the tablet.
+MARISOL, 50s, in scrubs under a fleece, is already reading it.
 
 Dana holds the same card to the kiosk's reader. The same chirp. She steps
 onto the plate.
@@ -66,7 +66,7 @@ It's three pounds.
 MARISOL
 It's red.
 
-Dana picks up her tablet and goes.
+Dana goes.
 
 ## 3. INT. CROSS-DOCK FLOOR — MORNING
 
@@ -350,7 +350,7 @@ Loretta looks out the window. Dana drives at the speed limit.
 
 Neither of them says anything, and it is not the old quiet.
 
-## 14. INT. DANA'S HOUSE, GROVEPORT — KITCHEN — NIGHT
+## 14. INT. DANA'S HOUSE, GROVEPORT — KITCHEN — EVENING
 
 Dana's kitchen. Dana's table. A radio on the counter, on, low.
 
@@ -395,19 +395,24 @@ mention. The bible should tag any of these it adopts as `[invented]` until
    contribution; nothing in `merged/L4.md` fixes it, and the 30% cap bounds
    it against a base the film never shows.
 3. **Dana's two lines at the kiosk** in scene 2 ("It's three pounds." "It's
-   red.") are added. `film/grip.md` gives Marisol's lines and Dana's silence.
-   Also added in scene 2: the kiosk screen clearing to green for the next
-   person.
+   red.") are added. `film/grip.md` gives Marisol's lines and no words for
+   Dana. Also added in scene 2: the kiosk screen clearing to green for the
+   next person, and the tablet on the desk being Marisol's (Dana's own
+   tablet first appears in scene 3).
 4. **Trey's break lines** after the four fixed ones (scene 5) put
    `film/grip-day.md`'s reported speech into direct speech: the surcharge,
    "no reason", "costs me less than the pill would", "not money", and the
-   weekend question with Dana's "No". Added business: Trey folding the bag
-   flat; Dana's suit taking her first step for her as she leaves.
+   weekend question with Dana's "No". Added: Dana's one-word "Money." before
+   Trey's "Not money."; Trey eating from a paper bag and folding it flat;
+   Dana's suit taking her first step for her as she leaves.
 5. **Devon's one word**, "Thursday" (scene 6), and Carol's unreturned look at
    lunch are added. `film/grip.md` gives Devon and Carol no dialogue. The
    draft calls Carol and Dana "the two women who have been here longest";
    no story file gives either woman's tenure, and the phrase is the
-   draft's.
+   draft's. Scene 4's traits are also the draft's: Carol "careful,
+   pleasant, quick to help the person beside her" (canon gives only "a
+   lead's favourite who has done nothing wrong but climb in assist level")
+   and Devon "good at it" (canon gives only his rank).
 6. **The aide's lines** (scene 8) put the clinic call into direct speech.
    The aide is unnamed and unseen, and says the two options aloud (the
    printed sheet `film/grip-day.md` mentions is seen later, folded in
@@ -423,9 +428,11 @@ mention. The bible should tag any of these it adopts as `[invented]` until
    and the coach is not gendered. Dana's "Put her on", "Mom" and "Mom, I'm
    at work", and Loretta's "I know where you are", are added.
 8. **Dana's "It's roster day. I can't leave till it's in."** (scene 8) is the
-   draft's reason Loretta waits on the bench from three until Dana arrives.
-   The roster is due by 18:00 (`film/grip.md`, Setting); Dana submits it
-   with the 17:20 override and leaves then. No story file sets a shift end.
+   draft's reason Loretta waits at the clinic from the 14:50 call until Dana
+   arrives in scene 12. The roster is due by 18:00 (`film/grip.md`,
+   Setting); the draft takes the 17:20 override as the roster going in,
+   though scene 10 shows the override and the doffing, not a submission.
+   No story file sets a shift end.
 9. **Marisol flexing her hand** (scene 9) is the draft's one visual for
    "her own grip is quietly going". She signs her own re-certifications;
    the film does not show it. Dana's nod and "It is a number" keep the
@@ -443,7 +450,9 @@ mention. The bible should tag any of these it adopts as `[invented]` until
     one evening; it claims nothing about her strength.
 14. **Scene 13**, the drive home, has no dialogue, and Dana drives at the
     speed limit, against her speed on Alum Creek. `film/grip-day.md` says
-    only that they drive home with the radio on.
+    only that they drive home with the radio on. "It is not the old quiet"
+    is the draft's reading of the silence against `film/grip.md`'s
+    Household ("the quiet made her easy to live with").
 15. **The radio** is on in the car (scene 13, `film/grip-day.md`) and again
     in the kitchen (scene 14, `film/grip.md`'s Fixed beats put "the radio
     on" at home). The draft honours both: a kitchen radio on the counter,
@@ -452,10 +461,12 @@ mention. The bible should tag any of these it adopts as `[invented]` until
 16. **Eli's homework and plate** (scene 14) are added set dressing. Nothing
     is said after his line; Dana keeps eating and the film cuts.
 17. **Smaller additions.** Scene 1: Dana drives in the exoskeleton under an
-    open hi-vis jacket, and the morning road is not named (the story files
-    name Alum Creek Drive only for the evening). Scene 7: the dead corner's
-    cameras cover only the fire exit, and Dana's hand goes to her hip and
-    comes away. Scene 9 is timed only "afternoon".
+    open hi-vis jacket; the pill bottle's cap is "ordinary white" where
+    `film/grip-day.md` says only "the old cap"; the morning road is not
+    named (the story files name Alum Creek Drive only for the evening).
+    Scene 7: the dead corner's cameras cover only the fire exit, and Dana's
+    hand goes to her hip and comes away. Scene 9 is timed only "afternoon".
+    Scene 14 is timed "evening", for dinner on a December day.
 
 ## Fixed lines, checked
 
