@@ -14,7 +14,7 @@ One dollar figure appears in the film (Script rulings 7). It is in scene 9.
 
 ---
 
-## 1. INT. DANA'S CAR — ALUM CREEK DRIVE — PRE-DAWN
+## 1. INT. DANA'S CAR — ROAD TO RICKENBACKER — PRE-DAWN
 
 Dark. December. The dash glow and passing sodium light are the only
 sources. The radio is off.
@@ -29,15 +29,18 @@ Her hand presses flat under her sternum and stays there. Monday.
 
 Rickenbacker's lights come up over the fields.
 
-## 2. INT. CLINIC TRAILER, RICKENBACKER CROSS-DOCK — 5:40
+## 2. EXT./INT. CROSS-DOCK DOOR AND CLINIC TRAILER — 5:40
 
-A single-wide trailer by the cross-dock door. Fluorescent light. A floor
+The personnel door of the cross-dock, steel, one reader beside it. Dana
+holds the card on her lanyard to the reader. It chirps. The door releases.
+
+Inside the door, a single-wide clinic trailer. Fluorescent light. A floor
 kiosk: scale plate, a screen, a badge reader. A tablet on the desk.
 
 MARISOL, 50s, in scrubs under a fleece, is already reading the tablet.
 
-Dana scans the badge on her lanyard. The reader chirps. She steps onto the
-plate.
+Dana holds the same card to the kiosk's reader. The same chirp. She steps
+onto the plate.
 
 The screen thinks. Then it shows a bar, and the bar is red, and under it a
 weight: 183.4.
@@ -197,7 +200,8 @@ Her phone. A clinic number. She steps out of the lane noise.
 
 AIDE (V.O.)
 Ms. Pruitt? It's about your mother. She's fine. She didn't pass the
-chair stand today. Three. She needed five.
+chair stand today. Three. She needed five. That's her second this
+year.
 
 Dana closes her eyes.
 
@@ -219,9 +223,9 @@ Mom.
 
 LORETTA (V.O.)
 I'm done. I'm done being tested like a horse. Three, five, grip this,
-stand up, sit down. The man in June, he signed, he said I did fine. You
-know where he is now? Gone. Doesn't take Medicare. So no, I'm not
-going back on it.
+stand up, sit down. June I did four. Four, and the coach signed for me,
+and that was fine. You know where that coach is now? Gone. They don't
+take Medicare. So no, I'm not going back on it.
 
 DANA
 Mom, I'm at work.
@@ -232,18 +236,19 @@ I know where you are.
 The aide again.
 
 AIDE (V.O.)
-She shouldn't drive herself home. We'd rather she didn't. She can wait
+She's not to drive herself home. I'm not letting her. She can wait
 here.
 
 DANA
-I can't leave before six.
+It's roster day. I can't leave till it's in.
 
 AIDE (V.O.)
 She can wait here.
 
-## 9. INT. CLINIC TRAILER — 15:00
+## 9. INT. CLINIC TRAILER — AFTERNOON
 
-Dana standing by the kiosk, not on it. Marisol behind the desk.
+Dana standing by the kiosk, not on it. Marisol behind the kiosk, at the
+tablet.
 
 Dana's phone in her hand: the plan's portal, her name, and under the red
 bar from this morning, one line:
@@ -265,9 +270,9 @@ She looks at the pill bottle in her bag.
 MARISOL
 Thirty's the ceiling. It's a number. Just take it.
 
-Dana puts the phone away. She does not take the bottle out.
+Dana nods. It is a number. She puts the phone away.
 
-Marisol flexes her right hand, once, under the desk, where she thinks no
+Marisol flexes her right hand, once, below the kiosk, where she thinks no
 one can see.
 
 ## 10. INT. CROSS-DOCK FLOOR — 17:20
@@ -280,7 +285,7 @@ six.
 
 A box opens.
 
-> OVERRIDE. REASON REQUIRED.
+> *Override. Reason required.*
 
 She types: output.
 
@@ -347,10 +352,13 @@ Neither of them says anything, and it is not the old quiet.
 
 ## 14. INT. DANA'S HOUSE, GROVEPORT — KITCHEN — NIGHT
 
-Dana's kitchen. Dana's table.
+Dana's kitchen. Dana's table. A radio on the counter, on, low.
 
 ELI, 10, at the table, homework and a plate. He looks up when the door
 opens.
+
+Loretta comes in first and takes her chair at the table. Dana comes in
+behind her, hangs her jacket, and does not turn the radio off.
 
 He looks at his mother's shoulders. He looks at his grandmother's colour.
 
@@ -377,8 +385,10 @@ the bible's Silent-on lists leave open, or adds a beat the story files do not
 mention. The bible should tag any of these it adopts as `[invented]` until
 `film/grip.md` rules on them.
 
-1. **The badge** is a card on a lanyard (scene 2). Ruling 1 says only that it
-   is the badge that opens the cross-dock door.
+1. **The badge** is a card on a lanyard (scene 2), and the film shows it
+   open the cross-dock personnel door and then the kiosk, the same chirp
+   both times. Ruling 1 says it is the badge that opens the cross-dock
+   door; the card form is the draft's.
 2. **The dollar figure** (scene 9) is the premium from January, shown on the
    portal as a monthly amount. Ruling 7 says the script sets it. The amount
    is a placeholder for the production to set against a real 2036 employer
@@ -386,48 +396,74 @@ mention. The bible should tag any of these it adopts as `[invented]` until
    it against a base the film never shows.
 3. **Dana's two lines at the kiosk** in scene 2 ("It's three pounds." "It's
    red.") are added. `film/grip.md` gives Marisol's lines and Dana's silence.
+   Also added in scene 2: the kiosk screen clearing to green for the next
+   person.
 4. **Trey's break lines** after the four fixed ones (scene 5) put
    `film/grip-day.md`'s reported speech into direct speech: the surcharge,
    "no reason", "costs me less than the pill would", "not money", and the
-   weekend question with Dana's "No".
+   weekend question with Dana's "No". Added business: Trey folding the bag
+   flat; Dana's suit taking her first step for her as she leaves.
 5. **Devon's one word**, "Thursday" (scene 6), and Carol's unreturned look at
-   lunch are added. `film/grip.md` gives Devon and Carol no dialogue.
+   lunch are added. `film/grip.md` gives Devon and Carol no dialogue. The
+   draft calls Carol and Dana "the two women who have been here longest";
+   no story file gives either woman's tenure, and the phrase is the
+   draft's.
 6. **The aide's lines** (scene 8) put the clinic call into direct speech.
-   The aide is unnamed and unseen. The aide reads the two options off a
-   sheet, as `film/grip-day.md` says, and says Loretta should not drive
-   herself home and can wait at the clinic.
+   The aide is unnamed and unseen, and says the two options aloud (the
+   printed sheet `film/grip-day.md` mentions is seen later, folded in
+   Loretta's lap in scene 12). The aide says Loretta is not to drive
+   herself home, "I'm not letting her", which is `film/grip.md`'s "the aide
+   will not let her" in the aide's voice, and that she can wait at the
+   clinic. "That's her second this year" states ruling 5 aloud.
 7. **Loretta's phone lines** (scene 8) render `film/grip.md`'s reported
    speech ("she will not go back on, she is done being tested like a
-   horse") as dialogue and add her account of the June coach ("Gone.
-   Doesn't take Medicare."), which is ruling 11 in her words. The programme
-   is not named.
-8. **Dana's "I can't leave before six"** (scene 8) is the draft's reason
-   Loretta waits on the bench from three until Dana arrives: roster day
-   closes at 18:00 and Dana leaves after the 17:20 override.
+   horse") as dialogue, state the June four and the coach's signature
+   (ruling 5), and give her account of the coach ("Gone. They don't take
+   Medicare."), which is ruling 11 in her words. The programme is not named
+   and the coach is not gendered. Dana's "Put her on", "Mom" and "Mom, I'm
+   at work", and Loretta's "I know where you are", are added.
+8. **Dana's "It's roster day. I can't leave till it's in."** (scene 8) is the
+   draft's reason Loretta waits on the bench from three until Dana arrives.
+   The roster is due by 18:00 (`film/grip.md`, Setting); Dana submits it
+   with the 17:20 override and leaves then. No story file sets a shift end.
 9. **Marisol flexing her hand** (scene 9) is the draft's one visual for
    "her own grip is quietly going". She signs her own re-certifications;
-   the film does not show it.
+   the film does not show it. Dana's nod and "It is a number" keep the
+   line about money, as ruling 10 requires; the bottle in her bag is looked
+   at before the line, as in `film/grip-day.md`, and not touched after it.
 10. **Carol's look** across the lane at 17:20 (scene 10), and Dana not going
     over, is how the draft shows "Dana knows the cost". No words pass
     between them.
 11. **The flag icon travelling upward** (scene 10) is the draft's image for
-    "flags it upward".
+    "flags it upward". Dana picking up her jacket and walking out closes
+    the scene; the story files end it at the logged doffing.
 12. **Loretta's car** is in frame in scene 12, three spaces from the bench,
     unidentified by make. Ruling 6 says it stays in the lot overnight.
 13. **Loretta standing without Dana's arm** (scene 12) is added. It is
     one evening; it claims nothing about her strength.
-14. **Scene 13**, the drive home, has no dialogue. `film/grip-day.md` says
+14. **Scene 13**, the drive home, has no dialogue, and Dana drives at the
+    speed limit, against her speed on Alum Creek. `film/grip-day.md` says
     only that they drive home with the radio on.
-15. **Eli's homework and plate** (scene 14) are added set dressing. Nothing
-    is said after his line; the film cuts.
+15. **The radio** is on in the car (scene 13, `film/grip-day.md`) and again
+    in the kitchen (scene 14, `film/grip.md`'s Fixed beats put "the radio
+    on" at home). The draft honours both: a kitchen radio on the counter,
+    already on, which Dana does not turn off. Loretta enters first and
+    takes her chair, so Eli has her colour to look at.
+16. **Eli's homework and plate** (scene 14) are added set dressing. Nothing
+    is said after his line; Dana keeps eating and the film cuts.
+17. **Smaller additions.** Scene 1: Dana drives in the exoskeleton under an
+    open hi-vis jacket, and the morning road is not named (the story files
+    name Alum Creek Drive only for the evening). Scene 7: the dead corner's
+    cameras cover only the fire exit, and Dana's hand goes to her hip and
+    comes away. Scene 9 is timed only "afternoon".
 
 ## Fixed lines, checked
 
 | Line | Scene | Source |
 |---|---|---|
-| "First one's only money." / "June's the one." | 2 | grip.md, People, Marisol; Fixed beats |
+| "First one's only money." / "June's the one." | 2 | grip.md, People, Marisol (both lines); Fixed beats (the first) |
 | "Your output's the best on the floor." / "I know." / "The column doesn't care." / "I know that too." | 5 | grip.md, Fixed beats |
 | "Thirty's the ceiling. It's a number. Just take it." | 9 | grip.md, Script rulings 10 |
-| "Override. Reason required." / "output" | 10 | grip.md, People, Dana; grip-day.md |
+| "Override. Reason required." / "output" | 10 | grip-day.md, 17:20 paragraph (the box's words); grip.md, People, Dana (the reason "output") |
 | "Where's your suit?" | 12 | grip.md, People, Loretta |
 | "You're standing different." | 14 | grip.md, Script rulings 9 |
