@@ -91,7 +91,9 @@ sparse and low.
 - No neon, chrome, holograms, flying anything, or visible "future" tech
   beyond the robots and the small devices the canon names.
 - No readable invented figures, prices, laws or brands in frame. Screens
-  show colour and bars unless a canon number is the point of the shot.
+  show colour and bars unless a canon number is the point of the shot. One
+  ruled exception (film/grip.md, Script rulings 7): the first-miss premium
+  on the plan's portal on Dana's phone, shown once as a dollar figure.
 - No gore. Harm is a fall, a bruise, a hand that cannot close.
 - No glamour light on anyone. The gym corner behind the charging bays is lit
   by the charging bays.

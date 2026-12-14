@@ -84,8 +84,8 @@ without it.
   three chair stands where five were needed. It is her second failure. In
   June she managed four and passed on appeal with a coach's note; today
   there is no note, and the refusal has been building for six months. She
-  drove herself to the clinic, as she always has; her car stays in the
-  clinic lot tonight. The alternatives are logged
+  drove herself to the clinic today; her car stays in the clinic lot
+  tonight. The alternatives are logged
   resistance training at an older-lifter gym slot, nine weeks' wait and
   rides she would need, or a 90-day pause. She takes the pause. On the phone
   she is loud for the first time in four years: she will not go back on, she
@@ -114,11 +114,11 @@ without it.
 
 ## The rest of the roster
 
-- Nine suited workers besides Trey, two of them named. Carol Mestas, 51,
+- Ten suited workers besides Trey, two of them named. Carol Mestas, 51,
   ranked sixth at the start of the day, a lead's favourite who has done
   nothing wrong but climb in assist level; Trey's override drops her to
   seventh and out of the six, and Dana knows the cost. Devon Hale, 33,
-  ranked second, safely inside. The other seven are seen as a group at the
+  ranked second, safely inside. The other eight are seen as a group at the
   exceptions lane and the lunch table; the column shows their numbers, and
   the film never learns their names.
 
@@ -139,7 +139,7 @@ here.
    door.
 2. "A cap and a number" is the 30% premium cap. The line is about money.
 3. Two roster workers are named, Carol Mestas and Devon Hale; the other
-   seven are background.
+   eight are background.
 4. Trey's override displaces Carol, sixth to seventh.
 5. Loretta's failure today is her second. She passed in June on appeal with
    four stands and a coach's note.
@@ -165,8 +165,7 @@ here.
   cannot drive herself home.
 - The arithmetic by the kiosk: her 30%, the June cliff, her mother off for
   good. The plan's portal on her phone shows the first-miss premium as a
-  dollar figure, once; it is the only figure the film shows, and no other
-  sum is spoken. Marisol: "It's a cap and a number. Just take it."
+  dollar figure, once; it is the only dollar sum the film shows or speaks. Marisol: "It's a cap and a number. Just take it."
 - 17:20: the override, reason "output". Trey moves into the six and Carol
   drops to seventh. The exoskeleton unclipped on the floor and hung on the
   rack; the hub logs the doffing to the second.
