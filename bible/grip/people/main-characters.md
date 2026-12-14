@@ -43,7 +43,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - She is on the plan's drug tier, premium discounted for a filled prescription and an in-band kiosk weight. [canon: grip.md, Setting]
 - At 5:40 she scans the badge that opens the cross-dock door, steps on, and the kiosk reads 183.4, three pounds short of the weight her plan wants, red: her first miss. [canon: grip.md, People; Fixed beats; Script rulings]
 - The kiosk is in Marisol's trailer, and Marisol reads the tablet before Dana reads the screen. [canon: grip-day.md, the drive in]
-- The plan's target is three pounds below 183.4, and grip.md's Setting says "in-band", so the target may be a band rather than one number; no figure beyond "three pounds short" is given. [derived] grip.md's People and Setting.
+- The plan's target is three pounds from 183.4 in a direction grip.md does not state, and grip.md's Setting says "in-band", so the target may be a band rather than one number; no figure beyond "three pounds short" is given. [derived] grip.md's People says only "three pounds short of the weight her plan wants"; Setting says "in-band".
 - A red at the kiosk means one of three things to the plan: she is skipping doses, or the drug has stopped working for her, or something else is wrong, and any of the three makes her a liability by BMI. [canon: grip.md, Setting]
 - The first of the three is probably true of her. [derived] grip.md's People gives the weekend skip; grip-day.md says the skip is "probably" why the kiosk reads red, and no stronger claim is made.
 - What the miss costs: a premium up by as much as 30%; the drug coverage gone if she misses again in June. [canon: grip.md, People]
@@ -75,13 +75,13 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - Loretta, 84, Dana's mother and Eli's grandmother. On Medicare's $199 benefit since it started and has loved the quiet for four years. [canon: grip.md, People]
 - She has lived with Dana and Eli in Dana's house in Groveport since the benefit started, and the quiet made her easy to live with. [canon: grip.md, Household]
 - Her move into Dana's house and her enrolment share the one date grip.md gives, "since the benefit started". [derived] Household and People use the same phrase for both.
-- grip.md ties "four years" to loving the quiet, not to the benefit; "since it started" is its only dating of her enrolment, and it names no date. [canon: grip.md, People]
+- grip.md ties "four years" to loving the quiet, not to the benefit; "since it started" is its only dating of her enrolment, and it names no date. [derived] A reading of what grip.md's People says and leaves out.
 - The permanent Medicare obesity benefit began in January 2032 at the $199 rate with a $50 copay. [canon: L4, Step 3 · 2032 · axis of worst: culture_and_body, Events, 2031-07] If "it" is the permanent benefit, she has been on since January 2032, about four years and eleven months by December 2036. [derived] January 2032 to December 2036.
 - Medicare also paid $199 from January 2030 under the Bridge successor. [canon: L4, Step 2 · 2030 · axis of worst: economy, Events, 2029-12] grip.md does not say which start it means. [derived] "Since it started" names neither.
-- Being over 65 with more than two years' use, she is subject to the Nov 2035 CMS rule: a grip-strength and chair-stand screen at six-monthly verification; a failed screen requires logged enrolment in prescribed resistance training or a 90-day pause. [canon: L4, The state (generator's severity 6), Conditioning or surveillance]
+- Being over 65 with more than two years' use, she is subject to the Nov 2035 CMS rule: a grip-strength and chair-stand screen at six-monthly verification; a failed screen requires logged enrolment in prescribed resistance training or a 90-day pause. [derived] The rule is L4's, The state (generator's severity 6), Conditioning or surveillance; applying it to Loretta follows from her age and her four years on the benefit.
 - Today, at her six-monthly verification, she fails the grip and chair-stand screen: three chair stands where five were needed. [canon: grip.md, People]
 - It is her second failure: in June she managed four and passed on appeal with a coach's note; today there is no note, and the refusal has been building for six months. [canon: grip.md, People; Script rulings]
-- Today's is the first failure that stands. [derived] The June failure was reversed on appeal; today there is no note, and grip.md does not say whether an appeal is attempted or open.
+- The June failure was reversed on appeal; today's has not been, as of the film's end. [derived] grip.md gives the June appeal and says only that today there is no note; whether an appeal is attempted or open today is not said, so whether today's failure stands for good is not settled.
 - The appeal and the coach's note are grip.md's addition; L4's rule names only the two outcomes of a failed screen, logged resistance training or a 90-day pause. [derived] L4's Conditioning or surveillance describes no appeal step and does not exclude one.
 - She drove herself to the clinic today; her car stays in the clinic lot tonight. [canon: grip.md, People; Script rulings]
 - The alternatives are logged resistance training at an older-lifter gym slot, nine weeks' wait and rides she would need, or a 90-day pause; she takes the pause. [canon: grip.md, People]
@@ -100,7 +100,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - He is at the kitchen table when the two women come home, and he says what he sees: "You're standing different." Nothing about the drug. It is the last line of the film. [canon: grip.md, People; Script rulings]
 - The kitchen table is Dana's; he lives there with his mother and grandmother. [canon: grip.md, Household]
 - He looks at his mother's shoulders and at his grandmother's colour. [canon: grip-day.md, home]
-- His line is about what he looked at. [derived] grip-day.md has him look at shoulders and colour; grip.md gives him a line about standing.
+- His line is about what he looked at: a child's reading of posture, with no column, kiosk or dynamometer behind it. [derived] grip-day.md has him look at shoulders and colour; grip.md gives him a line about standing; the scenes entry reads it the same way.
 - The approved indication is adolescent obesity 12+ (semaglutide, liraglutide). [canon: L4, Drugs, Indications beyond weight and diabetes] "Not eligible until 12" is that threshold. [derived]
 - L4 also records pediatric under-12 use under specialist care, slowed after the 2035 bone readout, as an off-label use. [canon: L4, Drugs, Mainstream off-label uses] Not a conflict: grip.md's eligibility is the approved one. [derived] Off-label specialist use is not eligibility.
 - Under 18 on the drug: 1.1%, about 800k, mostly adolescents 12+. [canon: L4, Key figures, Population note]
@@ -136,7 +136,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - At lunch he eats a whole sub, a foot of bread, and the room goes quiet the way it does. [canon: grip-day.md, lunch]
 - His body: broad shoulders, calluses, loud, hungry, first to the Friday "holiday menu" that he does not need a holiday for; he lifts for real, on the floor and after it. [canon: grip.md, Two bodies on the floor]
 - In the wider world his body reads as good insurance; at the hub he is the least covered person in the building. [canon: grip.md, Two bodies on the floor]
-- L4's ladder explains the first half: 'lift calluses', a DEXA-verified badge and steady weight signal a coached top-third regimen, and 'she lifts' has become shorthand for 'she has good insurance'. [canon: L4, Body and culture (generator's severity 6), What the body signals; Thinness and class] Trey sends the top-third signal while paying the hub's flat non-user surcharge. [derived]
+- L4's ladder explains the first half: 'lift calluses', a DEXA-verified badge and steady weight signal a coached top-third regimen, and 'she lifts' has become shorthand for 'she has good insurance'. [canon: L4, Body and culture (generator's severity 6), What the body signals; Thinness and class] Trey sends part of the top-third signal, the calluses and the "good insurance" read, while paying the hub's flat non-user surcharge; L4's full signal adds a DEXA-verified badge and steady weight, which grip.md does not give him. [derived]
 - Friday or Saturday 'holiday' dinners, where users skip a dose and eat fully, are the new ritual, and restaurants run weekend 'holiday menus'. [canon: L4, Body and culture (generator's severity 6), Eating as ritual; Economy (generator's severity 5), restaurants]
 
 ## 7. How the five sort, in grip.md's two bodies
@@ -176,7 +176,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - The amount of the first-miss premium the portal shows (grip.md's Script rulings say figures the film shows are set by the script, not there), and the dollar amounts of Dana's tier discount and Trey's flat non-user surcharge, which the film never shows or speaks.
 - Whether "the weight her plan wants" is a single number or a band, and if a band, how wide.
 - Dana's starting weight, her 5% target, and how long she has been at the hub or on the drug.
-- Whether "the old cap" on Dana's bottle means the fill predates the logging rollout or is simply the current cap on a December fill.
+- When Dana's bottle was filled. "The old cap" reads as the non-logging cap, set against the logging cap that arrives from the new year, as the places entry derives; the fill's date is not given.
 - Dana's house: where in Groveport, its size, whether owned outright or mortgaged, and how long she has had it.
 - Eli's father.
 - Which start "since it started" means for Loretta: the permanent benefit (Jan 2032) or the Bridge successor at $199 (Jan 2030).
@@ -189,7 +189,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - Whether Marisol has seen the portal figure Dana is looking at, or only knows the cap.
 - Whether Trey has ever taken the drug outside coverage; grip.md says only that he never enrolled in the drug coverage and opted out of the tier at hiring.
 - What Trey does on weekends; he offers to say and Dana declines.
-- Who the eight unnamed roster workers are. Their start-of-day ranks are fixed by grip.md (1, 3, 4, 5, 7, 8, 10 and 11, with Devon second, Carol sixth and Trey ninth), so the four cut with Carol are the ones who started at 7, 8, 10 and 11; only their identities are open.
+- Who the eight unnamed roster workers are. Their start-of-day ranks follow by elimination from grip.md's three fixed ranks (Devon second, Carol sixth, Trey ninth): 1, 3, 4, 5, 7, 8, 10 and 11; if the cut follows column order apart from the Trey-for-Carol override, the four cut with Carol are the ones who started at 7, 8, 10 and 11. [derived] Only their identities are open.
 - Carol Mestas and Devon Hale beyond their ages and ranks: drug, plan status, assist level, home.
 - What happens to Carol after 18:00, and whether she receives the displacement stipend.
 - Whether the five cut from the roster receive the displacement stipend L4's authored additions describe.

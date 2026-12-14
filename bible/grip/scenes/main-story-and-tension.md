@@ -1,6 +1,6 @@
 # Grip — the main story and the main tension
 
-Sources read, in order: merged/L4.md (full), film/grip.md (full), film/grip-day.md (full). bible/grip/ now holds one other accepted entry, places/look-of-2036-cards-and-danas-car.md; it is being refreshed separately and was not used as authority here. film/grip-look.md exists and was not read; it is not one of the story files this entry rests on. grip-day.md has no section headings, so its citations give the paragraph number. Refreshed 2026-12-05, replacing an entry accepted before the story files were rewritten; refreshed again 2026-12-14 against film/grip.md's new sections (The rest of the roster, Household, Script rulings) and its changed People bullets and Fixed beats.
+Sources read, in order: merged/L4.md (full), film/grip.md (full), film/grip-day.md (full). bible/grip/ holds two other accepted entries, people/main-characters.md and places/look-of-2036-cards-and-danas-car.md, refreshed alongside this one on 2026-12-14; neither was used as authority here. film/grip-look.md exists and was not read; it is not one of the story files this entry rests on. grip-day.md has no section headings, so its citations give the paragraph number. Refreshed 2026-12-05, replacing an entry accepted before the story files were rewritten; refreshed again 2026-12-14 against film/grip.md's new sections (The rest of the roster, Household, Script rulings) and its changed People bullets and Fixed beats.
 
 ## The main story
 
@@ -134,7 +134,7 @@ One dollar figure appears in the film, the first-miss premium on the plan's port
 
 Marisol's "a cap and a number" is the 30% premium cap, and the line is about money. [canon: film/grip.md, Script rulings]
 
-So the film prices one cost, the first-miss premium on the portal, and Marisol's known number is the cap that bounds it; the rest of the arithmetic, the June cliff and her mother's regain, stays in Dana's head, where grip-day.md says everyone in this world can do it. [derived] Script rulings 7 fixes the single figure and ruling 2 the line's meaning, and they are kept apart here; grip-day.md paragraph 8 has Dana do the arithmetic "the way everyone in this world can do it in their heads".
+So the film prices one cost, the first-miss premium on the portal, and Marisol's known number is the cap that bounds it; the rest of the arithmetic, the June cliff and her mother's regain, stays in Dana's head, where grip-day.md says everyone in this world can do it. [derived] Script rulings 7 fixes the single figure and ruling 2 the line's meaning, and they are kept apart here; Setting's "up to the 30% cap" is what makes the cap the bound on the first-miss premium; grip-day.md paragraph 8 has Dana do the arithmetic "the way everyone in this world can do it in their heads".
 
 Loretta has loved the quiet for four years, and today she is loud for the first time in four years. [canon: film/grip.md, People]
 
@@ -142,7 +142,7 @@ She has lived with Dana and Eli since the benefit started, and the quiet made he
 
 The loudness Dana hears on the phone is therefore a change in her own house, not only in her mother. [derived] Household puts Loretta at Dana's table for the whole span of the quiet; People makes today the first loud day in four years.
 
-Loretta's pause is the option L4's own ledger attaches regain to, and grip.md gives her two grounds for it, the nine weeks and the rides, and the refusal to go back on, and says the refusal has been building for six months, which is the span since the June pass on appeal with four stands and a coach's note. [derived] L4's Safety ledger lists mandated strength-screen pauses as a stop type under established weight regain; grip.md's People gives the wait, the rides, "she will not go back on", the June appeal and "the refusal has been building for six months". L4 does not weigh the pause against the training.
+Loretta's pause is the option L4's own ledger attaches regain to, and grip.md sets two things beside it: the alternative, nine weeks' wait and the rides she would need, and her refusal to go back on, which it says has been building for six months, the span since the June pass on appeal with four stands and a coach's note. Calling these her grounds is this entry's reading. [derived] L4's Safety ledger lists mandated strength-screen pauses as a stop type under established weight regain; grip.md's People gives the wait, the rides, "she will not go back on", the June appeal and "the refusal has been building for six months". L4 does not weigh the pause against the training.
 
 Today there is no note, so what June's appeal bought her was six months, and the test came back. [derived] People: "In June she managed four and passed on appeal with a coach's note; today there is no note"; the screen is six-monthly (L4, The state).
 
@@ -199,7 +199,7 @@ None hard. Checked:
 - Which daily pill Dana takes and its dose; her plan's target weight beyond "three pounds short" of 183.4.
 - Whether the badge scan at the kiosk logs the weigh-in to the hub's roster system as well as to the plan; whether it is what pins her row at the top of the column.
 - What Dana's own steadiness reads; her row is pinned at the top, unranked.
-- Whether the override of the roster survives the upward flag; who the eight unnamed workers are (by start-of-day rank, the four kept are 1, 3, 4 and 5 and the four cut with Carol Mestas started at 7, 8, 10 and 11; only the identities are open); whether the displacement stipend reaches the five; whether Carol learns why she dropped, and what Dana says to her, if anything.
+- Whether the override of the roster survives the upward flag; who the eight unnamed workers are (their start-of-day ranks follow by elimination from Devon second, Carol sixth and Trey ninth; if the cut follows column order apart from the override, the four kept are 1, 3, 4 and 5 and the four cut with Carol Mestas started at 7, 8, 10 and 11 [derived]; only the identities are open); whether the displacement stipend reaches the five; whether Carol learns why she dropped, and what Dana says to her, if anything.
 - Devon Hale beyond age and rank; what "safely inside" costs him in assist level.
 - Whether doffing the suit costs Dana a logged steadiness penalty as the waiver would; what happens to her premium and coverage after June; whether she ever signs the waiver.
 - What Trey does on weekends (he offers to tell her; she declines); his reasons for being off; whether he has ever taken the drug; whether he knows about the override.
