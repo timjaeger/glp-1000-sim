@@ -81,7 +81,11 @@ without it.
 - Loretta, 84, Dana's mother and Eli's grandmother. On Medicare's $199
   benefit since it started and has loved the quiet for four years. Today, at
   her six-monthly verification, she fails the grip and chair-stand screen:
-  three chair stands where five were needed. The alternatives are logged
+  three chair stands where five were needed. It is her second failure. In
+  June she managed four and passed on appeal with a coach's note; today
+  there is no note, and the refusal has been building for six months. She
+  drove herself to the clinic, as she always has; her car stays in the
+  clinic lot tonight. The alternatives are logged
   resistance training at an older-lifter gym slot, nine weeks' wait and
   rides she would need, or a 90-day pause. She takes the pause. On the phone
   she is loud for the first time in four years: she will not go back on, she
@@ -90,13 +94,16 @@ without it.
   your suit?"
 - Eli, 10, Dana's son, Loretta's grandson. Has never been on the drug. Not
   eligible until 12 and already asks about it. He is at the kitchen table
-  when the two women come home, and he says what he sees.
+  when the two women come home, and he says what he sees: "You're standing
+  different." Nothing about the drug. It is the last line of the film.
 - Marisol, 50s. Clinic nurse at the cross-dock and Dana's friend of six
   years. Runs the kiosk weigh-ins and the lift-capacity re-certifications.
   On the drug herself and believes in it. She reads Dana's red before Dana
   does and says "First one's only money. June's the one." Later, by the
-  kiosk, "It's a cap and a number. Just take it." Her own grip is quietly
-  going, and she signs her own re-certifications.
+  kiosk, "It's a cap and a number. Just take it." She means the 30% cap:
+  the worst case is a known number, so stop doing arithmetic. The line is
+  about money, and Dana hears it that way. Her own grip is quietly going,
+  and she signs her own re-certifications.
 - Trey, 26. Loader. Off by choice, and lifts. No exoskeleton, by waiver. He
   never enrolled in the drug coverage; he gives "no reason" on the intake
   form every six months and pays the surcharge tier for it. His output is
@@ -105,10 +112,48 @@ without it.
   has bolted a bar and plates to the floor in the dead corner behind the
   charging bays, and lifts there in the hub's dead hours.
 
+## The rest of the roster
+
+- Nine suited workers besides Trey, two of them named. Carol Mestas, 51,
+  ranked sixth at the start of the day, a lead's favourite who has done
+  nothing wrong but climb in assist level; Trey's override drops her to
+  seventh and out of the six, and Dana knows the cost. Devon Hale, 33,
+  ranked second, safely inside. The other seven are seen as a group at the
+  exceptions lane and the lunch table; the column shows their numbers, and
+  the film never learns their names.
+
+## Household
+
+- Dana, Eli and Loretta live together in Dana's house in Groveport. Loretta
+  has lived with them since the benefit started, and the quiet made her
+  easy to live with. The kitchen table is Dana's.
+
+## Script rulings
+
+Nine questions the bible's Silent-on lists left open and a script could not
+be written without, ruled 2026-12-14. Each adds to the world; none
+contradicts merged/L4.md. Figures the film shows are set by the script, not
+here.
+
+1. Dana scans a badge at the kiosk: the same badge that opens the cross-dock
+   door.
+2. "A cap and a number" is the 30% premium cap. The line is about money.
+3. Two roster workers are named, Carol Mestas and Devon Hale; the other
+   seven are background.
+4. Trey's override displaces Carol, sixth to seventh.
+5. Loretta's failure today is her second. She passed in June on appeal with
+   four stands and a coach's note.
+6. Loretta drove herself to the clinic; her car stays in the lot overnight.
+7. One dollar figure appears in the film: the first-miss premium on the
+   plan's portal on Dana's phone. No other sum is spoken or shown.
+8. The kitchen table is Dana's. Loretta has lived with Dana and Eli since
+   the benefit started.
+9. Eli's line, and the film's last: "You're standing different."
+
 ## Fixed beats, in order
 
-- 5:40, the kiosk: 183.4, red, first miss. Marisol's "First one's only
-  money."
+- 5:40, the kiosk: Dana scans the badge that opens the cross-dock door,
+  steps on, 183.4, red, first miss. Marisol's "First one's only money."
 - The floor: eleven at the exceptions lane, ten suited, Trey not. The roster
   banner: six names by 18:00. Four new units Thursday.
 - The break: "Your output's the best on the floor." "I know." "The column
@@ -119,9 +164,13 @@ without it.
 - 2:50: the clinic. Loretta fails, takes the pause, will not go back on,
   cannot drive herself home.
 - The arithmetic by the kiosk: her 30%, the June cliff, her mother off for
-  good. Marisol: "It's a cap and a number. Just take it."
-- 17:20: the override, reason "output". The exoskeleton unclipped on the
-  floor and hung on the rack; the hub logs the doffing to the second.
+  good. The plan's portal on her phone shows the first-miss premium as a
+  dollar figure, once; it is the only figure the film shows, and no other
+  sum is spoken. Marisol: "It's a cap and a number. Just take it."
+- 17:20: the override, reason "output". Trey moves into the six and Carol
+  drops to seventh. The exoskeleton unclipped on the floor and hung on the
+  rack; the hub logs the doffing to the second.
 - Alum Creek Drive: the pills out the window at the third light.
 - The clinic bench: "Where's your suit?"
-- Home: Eli at the table, the radio on, Dana eating.
+- Home: Eli at the table, the radio on, Dana eating. Eli: "You're standing
+  different."
