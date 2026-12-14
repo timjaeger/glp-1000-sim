@@ -61,7 +61,7 @@ much as 30%, the drug coverage gone if she misses again in June. Her mother
 off the drug for good: regain, the fracture tail, the home help the pause
 might bring and Medicare's drug benefit will not pay for. Two of them off.
 She knows what the numbers say. She looks at the pill bottle in her bag.
-Marisol, behind the kiosk, says it is a cap and a number. Just take it.
+Marisol, behind the kiosk, says thirty is the ceiling. It is a number. Just take it.
 
 17:20. She opens the roster, moves Trey from ninth into the six, and the
 portal opens a box that says *Override. Reason required.* She types "output"

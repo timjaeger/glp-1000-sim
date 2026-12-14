@@ -83,8 +83,11 @@ without it.
   her six-monthly verification, she fails the grip and chair-stand screen:
   three chair stands where five were needed. It is her second failure. In
   June she managed four and passed on appeal with a coach's note; today
-  there is no note, and the refusal has been building for six months. She
-  drove herself to the clinic today; her car stays in the clinic lot
+  there is no note, and the refusal has been building for six months. The
+  June coach came with a clinic-run connected-dynamometer programme that
+  took her for a few weeks and signed the note; over the summer it stopped
+  taking Medicare patients, and the one thing that worked was taken away.
+  She drove herself to the clinic today; her car stays in the clinic lot
   tonight. The alternatives are logged
   resistance training at an older-lifter gym slot, nine weeks' wait and
   rides she would need, or a 90-day pause. She takes the pause. On the phone
@@ -100,9 +103,9 @@ without it.
   years. Runs the kiosk weigh-ins and the lift-capacity re-certifications.
   On the drug herself and believes in it. She reads Dana's red before Dana
   does and says "First one's only money. June's the one." Later, by the
-  kiosk, "It's a cap and a number. Just take it." She means the 30% cap:
-  the worst case is a known number, so stop doing arithmetic. The line is
-  about money, and Dana hears it that way. Her own grip is quietly going,
+  kiosk, "Thirty's the ceiling. It's a number. Just take it." She means the
+  30% cap: the worst case is a known number, so stop doing arithmetic. The
+  line is about money and nothing else, and Dana hears it that way. Her own grip is quietly going,
   and she signs her own re-certifications.
 - Trey, 26. Loader. Off by choice, and lifts. No exoskeleton, by waiver. He
   never enrolled in the drug coverage; he gives "no reason" on the intake
@@ -131,13 +134,15 @@ without it.
 ## Script rulings
 
 Nine questions the bible's Silent-on lists left open and a script could not
-be written without, ruled 2026-12-14. Each adds to the world; none
-contradicts merged/L4.md. Figures the film shows are set by the script, not
-here.
+be written without, ruled 2026-12-14, and two tensions the continuity judge
+raised between those rulings, ruled the same day (10 and 11). Each adds to
+the world; none contradicts merged/L4.md. Figures the film shows are set by
+the script, not here.
 
 1. Dana scans a badge at the kiosk: the same badge that opens the cross-dock
    door.
-2. "A cap and a number" is the 30% premium cap. The line is about money.
+2. Marisol's line by the kiosk is about the 30% premium cap and about money
+   only. (Its wording is set by ruling 10.)
 3. Two roster workers are named, Carol Mestas and Devon Hale; the other
    eight are background.
 4. Trey's override displaces Carol, sixth to seventh.
@@ -149,6 +154,13 @@ here.
 8. The kitchen table is Dana's. Loretta has lived with Dana and Eli since
    the benefit started.
 9. Eli's line, and the film's last: "You're standing different."
+10. Marisol's line is "Thirty's the ceiling. It's a number. Just take it."
+    It names the cap outright so that it cannot be heard as the pill cap;
+    the pun is not in the film.
+11. Loretta's June coach belonged to a clinic-run connected-dynamometer
+    programme that stopped taking Medicare patients over the summer. That
+    is why there is a note in June and none in December, and why the only
+    training route today is the older-lifter gym slot nine weeks out.
 
 ## Fixed beats, in order
 
@@ -165,7 +177,8 @@ here.
   cannot drive herself home.
 - The arithmetic by the kiosk: her 30%, the June cliff, her mother off for
   good. The plan's portal on her phone shows the first-miss premium as a
-  dollar figure, once; it is the only dollar sum the film shows or speaks. Marisol: "It's a cap and a number. Just take it."
+  dollar figure, once; it is the only dollar sum the film shows or speaks.
+  Marisol: "Thirty's the ceiling. It's a number. Just take it."
 - 17:20: the override, reason "output". Trey moves into the six and Carol
   drops to seventh. The exoskeleton unclipped on the floor and hung on the
   rack; the hub logs the doffing to the second.
