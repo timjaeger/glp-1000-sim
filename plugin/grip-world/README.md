@@ -18,6 +18,7 @@ The plugin carries no world files. The canon stays in this repository:
 - `merged/L4.md` (canon, outranks everything)
 - `film/grip.md`, `film/grip-day.md` (story facts)
 - `bible/grip/` (accepted `/world` entries)
+- `film/grip-look.md` (the shared visual style `/grip-shot` applies)
 
 ## Install in claude.ai chat
 
@@ -29,7 +30,7 @@ The plugin carries no world files. The canon stays in this repository:
    ```
 
 2. Go to claude.ai > Customize > Plugins and upload `grip-world.zip`.
-3. Make a Project for the film and add the four canon paths above to its
+3. Make a Project for the film and add the five paths above to its
    knowledge (or add the GitHub repository with "+" > Add from GitHub).
    Without them `/world` stops and asks for the files, by design.
 4. Enable the Higgsfield connector in the Project if you want `/grip-shot`
