@@ -1,6 +1,6 @@
 # Grip — the main characters
 
-Sources read, in order: merged/L4.md (full), film/grip.md (full, re-read 2026-12-14 for the sections The rest of the roster, Household and Script rulings), film/grip-day.md (full), bible/grip/scenes/main-story-and-tension.md, bible/grip/places/look-of-2036-cards-and-danas-car.md. The two accepted entries predate the story rewrite; where they disagree with film/grip.md, grip.md is followed (the disagreements are listed under Conflicts). report/L1.md, L2.md and L3.md were not opened.
+Sources read, in order: merged/L4.md (full), film/grip.md (full, re-read 2026-12-14 for the sections The rest of the roster, Household and Script rulings), film/grip-day.md (full), bible/grip/scenes/main-story-and-tension.md, bible/grip/places/look-of-2036-cards-and-danas-car.md. The two other accepted entries were refreshed alongside this one on 2026-12-14 and now agree with film/grip.md (see Conflicts). report/L1.md, L2.md and L3.md were not opened.
 
 Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>] cites the section heading (Setting, Two bodies on the floor, The story in one line, People, The rest of the roster, Household, Script rulings, Fixed beats). film/grip-day.md has no section headings, so it is cited by paragraph subject, e.g. [canon: grip-day.md, the drive in].
 
@@ -34,7 +34,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 ## 2. Dana Pruitt
 
 - Dana Pruitt, 44. Single. Leads the eleven on the human roster and wears the suit herself. [canon: grip.md, People]
-- She owns the house in Groveport where she, Eli and Loretta live; Loretta has lived with them since the benefit started, and the quiet made her easy to live with. [canon: grip.md, Household]
+- The house in Groveport where she, Eli and Loretta live is Dana's; Loretta has lived with them since the benefit started, and the quiet made her easy to live with. [canon: grip.md, Household] Whether she owns it or rents it is not said. [derived] Household says "Dana's house" and nothing about title.
 - On the daily pill, which she skips on weekends; her fills count as adherent, because the gate measures fills and kiosk weights, not doses. [canon: grip.md, People]
 - She took the pill this morning and did not take it Saturday or Sunday, which is why the Monday nausea sits under her sternum; the pill is in the cup holder in its bottle with the old cap. [canon: grip-day.md, the drive in]
 - Her Monday is the world's Monday: dose holidays add a new wave of 'restart nausea' on Mondays. [canon: L4, Safety ledger, Gastrointestinal]
@@ -43,9 +43,9 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - She is on the plan's drug tier, premium discounted for a filled prescription and an in-band kiosk weight. [canon: grip.md, Setting]
 - At 5:40 she scans the badge that opens the cross-dock door, steps on, and the kiosk reads 183.4, three pounds short of the weight her plan wants, red: her first miss. [canon: grip.md, People; Fixed beats; Script rulings]
 - The kiosk is in Marisol's trailer, and Marisol reads the tablet before Dana reads the screen. [canon: grip-day.md, the drive in]
-- If the in-band weight is a single number, its edge is about 180.4. [derived] 183.4 minus three pounds; grip.md's Setting says "in-band", so the plan's target may be a band rather than one number.
+- The plan's target is three pounds below 183.4, and grip.md's Setting says "in-band", so the target may be a band rather than one number; no figure beyond "three pounds short" is given. [derived] grip.md's People and Setting.
 - A red at the kiosk means one of three things to the plan: she is skipping doses, or the drug has stopped working for her, or something else is wrong, and any of the three makes her a liability by BMI. [canon: grip.md, Setting]
-- The first of the three is true of her. [derived] grip.md's People gives the weekend skip; grip-day.md says the skip is "probably" why the kiosk reads red.
+- The first of the three is probably true of her. [derived] grip.md's People gives the weekend skip; grip-day.md says the skip is "probably" why the kiosk reads red, and no stronger claim is made.
 - What the miss costs: a premium up by as much as 30%; the drug coverage gone if she misses again in June. [canon: grip.md, People]
 - A second miss drops her from the drug tier altogether, after which she pays Trey's surcharge and gets nothing for it; that is the cliff Marisol means by "June's the one." [canon: grip.md, Setting]
 - That sequence is L4's two-miss rule paired with the Jan 2036 guidance's 30% cap. [derived] L4's Imports from L2 names both; grip.md orders them first miss, second miss.
@@ -56,7 +56,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - By the kiosk she does the arithmetic: her 30%, the June cliff, her mother off for good. [canon: grip.md, Fixed beats]
 - The plan's portal on her phone shows the first-miss premium as a dollar figure, once; it is the only dollar sum the film shows or speaks. [canon: grip.md, Fixed beats; Script rulings]
 - The mother half of that arithmetic is regain, the fracture tail, and the home help the pause might bring and Medicare's drug benefit will not pay for. [canon: grip-day.md, the arithmetic by the kiosk]
-- Fracture, fall and home-health costs keep landing on Part A and MA medical budgets while the drug sits in Part D at a fixed $199. [canon: L4, Economy (generator's severity 5), insurance; Open tensions at the end of the simulation] Her sums match L4's. [derived] grip-day.md's "home help Medicare's drug benefit will not pay for" is L4's Part A versus Part D split.
+- Fracture, fall and home-health costs keep landing on Part A and MA medical budgets while the drug sits in Part D at a fixed $199. [canon: L4, Economy (generator's severity 5), insurance; Open tensions at the end of the simulation] Dana's arithmetic lands where L4's does. [derived] grip-day.md's "home help Medicare's drug benefit will not pay for" is L4's Part A versus Part D split.
 - At 17:20 she overrides the roster to keep Trey, reason "output"; the portal opens a box that says Override. Reason required, accepts "output" and flags it upward. [canon: grip.md, People; grip-day.md, 17:20]
 - Trey moves into the six and Carol Mestas drops from sixth to seventh, out of the six; Dana knows the cost. [canon: grip.md, Fixed beats; The rest of the roster; Script rulings]
 - The override trades a lead's favourite for the floor's best output. [derived] grip.md's The rest of the roster calls Carol a lead's favourite and its People gives Trey the highest output; the two facts meet at the one slot.
@@ -81,7 +81,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - Being over 65 with more than two years' use, she is subject to the Nov 2035 CMS rule: a grip-strength and chair-stand screen at six-monthly verification; a failed screen requires logged enrolment in prescribed resistance training or a 90-day pause. [canon: L4, The state (generator's severity 6), Conditioning or surveillance]
 - Today, at her six-monthly verification, she fails the grip and chair-stand screen: three chair stands where five were needed. [canon: grip.md, People]
 - It is her second failure: in June she managed four and passed on appeal with a coach's note; today there is no note, and the refusal has been building for six months. [canon: grip.md, People; Script rulings]
-- Today's is the first failure that stands. [derived] The June failure was reversed on appeal; today's is not appealed.
+- Today's is the first failure that stands. [derived] The June failure was reversed on appeal; today there is no note, and grip.md does not say whether an appeal is attempted or open.
 - The appeal and the coach's note are grip.md's addition; L4's rule names only the two outcomes of a failed screen, logged resistance training or a 90-day pause. [derived] L4's Conditioning or surveillance describes no appeal step and does not exclude one.
 - She drove herself to the clinic today; her car stays in the clinic lot tonight. [canon: grip.md, People; Script rulings]
 - The alternatives are logged resistance training at an older-lifter gym slot, nine weeks' wait and rides she would need, or a 90-day pause; she takes the pause. [canon: grip.md, People]
@@ -114,7 +114,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - She means the first line kindly. [canon: grip-day.md, the drive in]
 - "June's the one" means the cliff: the second miss that drops Dana from the drug tier. [canon: grip.md, Setting]
 - "A cap and a number" means the 30% premium cap: the worst case is a known number, so stop doing arithmetic; the line is about money, and Dana hears it that way. [canon: grip.md, People; Script rulings]
-- The number she means is the one the portal shows: the first-miss premium, the film's only dollar figure. [derived] grip.md's Fixed beats puts the portal figure in the same beat as her line.
+- The portal's first-miss figure appears in the same beat as her line, but grip.md ties her "number" only to the cap, not to the portal. [derived] Script rulings 2 names the 30% cap; Fixed beats puts the portal figure in the same beat and says nothing more.
 - Her own grip is quietly going, and she signs her own re-certifications. [canon: grip.md, People]
 - Some warehouse employers add 'lift capacity' re-certification for medicated workers over 55 after injury claims. [canon: L4, The state (generator's severity 6), Workforce or military]
 - Grip-strength decline is measurable after 18 months in untrained users. [canon: L4, Safety ledger, Lean mass (muscle) loss and sarcopenia]
@@ -166,11 +166,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 
 - None in the request. Nothing asked for contradicts L4.md, grip.md or grip-day.md.
 - Checked and consistent: Eli "not eligible until 12" against the 12+ indication; Loretta's benefit "since it started" against the January 2032 permanent benefit and the January 2030 Bridge successor, either of which fits; the grip and chair-stand screen, five stands, the 90-day pause and the older-lifter gym against the Nov 2035 CMS rule; the discounted drug tier, the 30% surcharge on a first miss and loss of the drug tier on a second against L4's two-miss rule and the Jan 2036 guidance; Trey's flat non-user surcharge with no gate to miss against L4's imported off-needs-a-reason norm; robots, exoskeletons, steadiness score and dose-logging caps against the authored additions; Loretta's June appeal with four stands and a coach's note against L4's screen rule, which names no appeal step and excludes none; the Household and the two named roster workers (ages 51 and 33) against nothing in L4; the single dollar figure against L4's prices, which grip.md does not restate. grip.md's Script rulings say each ruling adds to the world and none contradicts merged/L4.md; checked, that holds.
-- Accepted entries that disagree with grip.md after the rewrite (grip.md followed, as instructed):
-  - bible/grip/scenes/main-story-and-tension.md says Loretta takes the pause "because the gym is a drive away and Dana cannot take her, since checkpoint day is roster day". grip.md, People: the alternative was "nine weeks' wait and rides she would need". bible/grip/places/look-of-2036-cards-and-danas-car.md repeats the older reason in its section 3.
-  - main-story-and-tension.md lists Eli without a relation and marks it Silent on. grip.md, People: Dana's son, Loretta's grandson.
-  - main-story-and-tension.md marks as Silent on whether hub workers wear exoskeletons, how the roster cut is decided, whether this is Dana's first miss, her weight, and any ending. grip.md now states all of these (Setting; People; Fixed beats).
-  - Both accepted entries cite grip.md headings that no longer exist ("The hub", "Dana Pruitt bullet", "Loretta bullet"); the current headings are Setting, Two bodies on the floor, The story in one line, People, The rest of the roster, Household, Script rulings, Fixed beats.
+- The other two accepted entries, bible/grip/scenes/main-story-and-tension.md and bible/grip/places/look-of-2036-cards-and-danas-car.md, were refreshed with this one on 2026-12-14. Their earlier disagreements with grip.md (an older reason for Loretta's pause, Eli without a relation, exoskeletons and the roster cut marked Silent on, dead heading names) are gone; both now cite grip.md's current headings and state what grip.md states. No disagreement between the three entries remains.
 - Inside L4, not the request: Lorraine Bell's weekend lines contradict each other, as the judge noted and L4 records; grip.md's Dana does not inherit the contradiction.
 
 ## Silent on
@@ -193,7 +189,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - Whether Marisol has seen the portal figure Dana is looking at, or only knows the cap.
 - Whether Trey has ever taken the drug outside coverage; grip.md says only that he never enrolled in the drug coverage and opted out of the tier at hiring.
 - What Trey does on weekends; he offers to say and Dana declines.
-- The eight unnamed roster workers, and which of them fall outside the six besides Carol Mestas.
+- Who the eight unnamed roster workers are. Their start-of-day ranks are fixed by grip.md (1, 3, 4, 5, 7, 8, 10 and 11, with Devon second, Carol sixth and Trey ninth), so the four cut with Carol are the ones who started at 7, 8, 10 and 11; only their identities are open.
 - Carol Mestas and Devon Hale beyond their ages and ranks: drug, plan status, assist level, home.
 - What happens to Carol after 18:00, and whether she receives the displacement stipend.
 - Whether the five cut from the roster receive the displacement stipend L4's authored additions describe.
