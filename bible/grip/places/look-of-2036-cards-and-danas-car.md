@@ -2,7 +2,7 @@
 
 Suggested homes if accepted: bible/grip/places/ (section 1), bible/grip/things/ (sections 2 and 3).
 
-Refreshed against the current story files. The film is now one day, the December 2036 checkpoint day at the Rickenbacker cross-dock, from 5:40 to dinner. [canon: grip.md — Setting] The earlier version of this entry quoted a Loretta sentence ("because the gym is a drive away and Dana cannot take her") that is no longer in grip.md; it is removed below and nothing rests on it. [derived: the sentence does not appear in the current grip.md People, Loretta bullet]
+Refreshed against the current story files. The film is now one day, the December 2036 checkpoint day at the Rickenbacker cross-dock, from 5:40 to dinner. [canon: grip.md — Setting] The earlier version of this entry quoted a Loretta sentence ("because the gym is a drive away and Dana cannot take her") that is no longer in grip.md; it is removed below and nothing rests on it. [derived: the sentence does not appear in the current grip.md People, Loretta bullet] grip.md has since gained a Script rulings section, nine rulings dated 2026-12-14, and the ones that touch this entry (the kiosk badge, Loretta's car, the one dollar figure, the household) are folded in below. [canon: grip.md — Script rulings]
 
 Sources in rank order: merged/L4.md; film/grip.md; film/grip-day.md; film/grip-look.md, a production document that is not canon and is cited here only for look choices, never for what exists in the world. It says so itself, as a look-document statement and not a world fact: "This is a production document, not canon: it decides how the world is photographed, never what is in it." [look: film/grip-look.md — header] Step-0 facts come from data/step0_baseline.json, the researched baseline. [canon: data/step0_baseline.json]
 
@@ -56,7 +56,7 @@ The wider world, from L4:
 The hub, from the story files:
 
 - Groveport, Ohio; a cross-dock at Rickenbacker; one day, the December 2036 checkpoint day, from 5:40 in the morning to dinner. [canon: grip.md — Setting]
-- The January 2036 premium guidance is in force, so coverage at the hub carries a surcharge of up to 30% for workers who miss the six-month gate, and the drug coverage goes on a second miss. [canon: grip.md — Setting]
+- The January 2036 premium guidance is in force, so coverage at the hub carries a surcharge of up to 30% for workers who miss the six-month gate, and the drug coverage goes on a second miss. [canon: grip.md — Setting] Being on the drug and in band is the plan's cheap tier: a filled prescription and an in-band kiosk weight read as low risk and the premium is discounted for it; a first miss raises the premium up to the 30% cap, and a second miss drops the worker from the drug tier to the flat non-user surcharge. [canon: grip.md — Setting]
 - The hub's floors are run by humanoid robots; Dana leads a human roster of eleven who handle the exceptions the robots decline; with her, twelve humans on the floor. [canon: grip.md — Setting]
 - "The floor is a town run by machines. Pallets move themselves." Eleven humans stand at the exceptions lane waiting for the freight the robots decline. [canon: grip-day.md — body, para 2]
 - The breakroom screen shows the steadiness column live. [canon: grip.md — Setting]
@@ -64,7 +64,7 @@ The hub, from the story files:
 - The dose-logging rollout has reached the hub's pharmacy; from the new year every fill comes with a logging cap, so this is the last checkpoint at which the gate sees fills and not doses; restart packs sit on the pharmacy shelf by the door. [canon: grip.md — Setting]
 - The hub issues a soft exoskeleton to every human on the roster; a worker may decline it by signing a waiver; ten of the eleven wear the suit, one has signed the waiver. [canon: grip.md — Setting] The exoskeletons are soft grey, and Dana's hums at her hips as she walks. [canon: grip-day.md — body, para 2]
 - The suits' assist levels have climbed every quarter for a year as the drug takes muscle, and the steadiness column reads the climb. [canon: grip.md — Two bodies on the floor]
-- The kiosk Dana stands on at 5:40 is in Marisol's trailer, and Marisol reads a tablet before Dana reads the screen. [canon: grip-day.md — body, para 1] Marisol runs the kiosk weigh-ins and the lift-capacity re-certifications. [canon: grip.md — People, Marisol]
+- The kiosk Dana stands on at 5:40 is in Marisol's trailer, and Marisol reads a tablet before Dana reads the screen. [canon: grip-day.md — body, para 1] Dana scans a badge at the kiosk before she steps on: the same badge that opens the cross-dock door. [canon: grip.md — Script rulings, 1; Fixed beats, 5:40] Marisol runs the kiosk weigh-ins and the lift-capacity re-certifications. [canon: grip.md — People, Marisol]
 - There are charging bays on the floor, with a dead corner behind them where Trey has bolted a bar and plates to the floor. [canon: grip.md — People, Trey]
 - The hub logs the doffing of an exoskeleton to the second. [canon: grip.md — Fixed beats, 17:20]
 - The roster portal opens a box that says "Override. Reason required." and flags an accepted override upward. [canon: grip-day.md — body, para 9]
@@ -129,16 +129,17 @@ From L4:
 - Dose-logging pens and pill caps, which will make dose holidays visible to payers; employers and CMS are starting to ask for dose-level data such as smart-pen logs and pill-bottle sensors. [canon: Open tensions; Authored additions]
 
 From the story files:
-- Trey gives "no reason" on the intake form every six months and pays the surcharge tier for it. [canon: grip.md — People, Trey] He says it costs him less than the pill would cost him, "by which he does not mean money". [canon: grip-day.md — body, para 4]
+- Trey gives "no reason" on the intake form every six months and pays the surcharge tier for it. [canon: grip.md — People, Trey] He opted out of the drug tier at hiring and has paid the flat non-user surcharge ever since; he has no gate to miss because he is not on the plan's drug benefit at all. [canon: grip.md — Setting] He says it costs him less than the pill would cost him, "by which he does not mean money". [canon: grip-day.md — body, para 4]
 - Trey has signed the exoskeleton waiver, the way the plan lets a worker decline the drug by giving a reason; both cost steadiness. [canon: grip.md — Setting; People, Trey]
 - Dana's pill is in the cup holder in its bottle "with the old cap", and she took it this morning. [canon: grip-day.md — body, para 1] The old cap is the non-logging one: from the new year every fill at the hub's pharmacy comes with a logging cap. [canon: grip.md — Setting; derived: "old" is set against the logging cap that arrives in the new year]
-- Marisol's line by the kiosk, "It's a cap and a number. Just take it." [canon: grip.md — People, Marisol; Fixed beats]
+- Marisol's line by the kiosk, "It's a cap and a number. Just take it." [canon: grip.md — People, Marisol; Fixed beats] The cap she means is the 30% premium cap, not the pill cap: the worst case is a known number, so stop doing arithmetic; the line is about money, and Dana hears it that way. [canon: grip.md — People, Marisol; Script rulings, 2]
+- The plan's portal on Dana's phone shows the first-miss premium as a dollar figure, once, in the arithmetic-by-the-kiosk beat; it is the only dollar sum the film shows or speaks. [canon: grip.md — Script rulings, 7; Fixed beats, The arithmetic by the kiosk] The amount is set by the script, not by grip.md. [canon: grip.md — Script rulings, preamble] So the plan's portal is something Dana reads on her phone, not only on the hub's tablets and screens. [derived: the beat places the portal on her phone]
 - The kiosk in Marisol's trailer reads 183.4 at 5:40, red, three pounds short of the number Dana's plan wanted from her today. [canon: grip.md — People, Dana Pruitt; grip-day.md — body, para 1] L4's kiosk shows green for a pass and grip.md's shows red for a miss; no canon text names a third colour. [canon: A day in the life; grip.md — People, Dana Pruitt; derived: only green and red are named]
 - Loretta's printed sheet of options, folded in her lap on the clinic bench. [canon: grip-day.md — body, paras 7 and 11]
 - The roster banner and the steadiness column on Dana's tablet and the breakroom screen; Trey's row reads adherence zero and the label "inconsistent", ninth of eleven. [canon: grip.md — Setting; People, Trey]
 - The override box, "Override. Reason required.", which accepts "output" and flags it upward. [canon: grip-day.md — body, para 9]
-- Look choices for all of these, not world facts: screens show colour and bars unless a canon number is the point of the shot; no readable invented figures, prices, laws or brands in frame; the kiosk's green, amber and red are among the few colours allowed to sing; the restart packs' box colour is the brightest thing on the pharmacy shelf; hands get their own close-ups on the pill cap and the dynamometer. [look: film/grip-look.md — What the look never does; Image, Saturation; Image, Palette by place; Camera, Framing] The amber is grip-look's choice; no canon sentence puts an amber state on a kiosk. [derived: see the green/red note above]
-- Optional prop if the film needs one: if Dana scans a badge at Marisol's kiosk, as Lorraine does at the Kroger, it is the same badge that opens the cross-dock door. [invented: contradicts nothing; adds no policy, drug, statistic or dated event]
+- Look choices for all of these, not world facts: screens show colour and bars unless a canon number is the point of the shot; no readable invented figures, prices, laws or brands in frame, with one ruled exception, the first-miss premium on the plan's portal on Dana's phone, shown once as a dollar figure; the kiosk's green, amber and red are among the few colours allowed to sing; the restart packs' box colour is the brightest thing on the pharmacy shelf; hands get their own close-ups on the pill cap and the dynamometer. [look: film/grip-look.md — What the look never does; Image, Saturation; Image, Palette by place; Camera, Framing] The amber is grip-look's choice; no canon sentence puts an amber state on a kiosk. [derived: see the green/red note above]
+- The badge Dana scans at Marisol's kiosk at 5:40 is the same badge that opens the cross-dock door. [canon: grip.md — Script rulings, 1; Fixed beats, 5:40] As with Lorraine's badge at the Kroger, no text says whether it is a plastic card, a fob or a phone. [derived: neither the ruling nor the beat describes the badge's form]
 
 ## 3. Dana's car
 
@@ -146,11 +147,12 @@ From the story files:
 - She drives too fast down Alum Creek with the window down in the cold; the bottle is in her hand at the first light, the cap comes off at the second, and at the third she tips the pills out the window; the car behind her does not slow. [canon: grip-day.md — body, para 10] The pills go out at the third light on Alum Creek Drive, on the way to collect her mother. [canon: grip.md — People, Dana Pruitt; Fixed beats, Alum Creek Drive]
 - So Dana's car has a radio, a cup holder, a driver's window that opens, and she drives it herself with her hand on the wheel; Alum Creek Drive has at least three traffic lights between the hub and where she throws the pills, and other cars are on it. [derived: each item is named or implied in grip-day.md paras 1 and 10; "drives too fast" and the opened cap in her hand describe a person driving, not being driven]
 - After collecting Loretta, they drive home with the radio on. [canon: grip-day.md — body, para 11; grip.md — Fixed beats, Home: "the radio on"]
-- Loretta cannot drive herself home: the aide will not let her, and Dana collects her. [canon: grip.md — People, Loretta] The aide's refusal implies Loretta was expected to drive herself home today. [derived: "will not let her drive herself home" names driving herself as today's alternative; the canon says nothing about her driving on other days]
+- Loretta drove herself to the clinic today; her car stays in the clinic lot tonight. [canon: grip.md — People, Loretta; Script rulings, 6] She cannot drive herself home: the aide will not let her, and Dana collects her. [canon: grip.md — People, Loretta] So Loretta, at 84, has a car of her own and drives it, and the household has at least two cars, Dana's and Loretta's. [derived: Loretta drove herself to the clinic in a car that is hers, and Dana drives a separate car to the hub and to the clinic]
+- Dana, Eli and Loretta live together in Dana's house in Groveport; Loretta has lived with them since the benefit started, and the kitchen table is Dana's. [canon: grip.md — Household; Script rulings, 8] The drive home from the clinic with the radio on therefore ends at Dana's house in Groveport. [derived: home is Dana's house for all three]
 - Loretta's gym alternative would have meant nine weeks' wait "and rides she would need". [canon: grip.md — People, Loretta]
-- Lorraine, in L4's own vignette, drives to her mother's clinic in Riverdale at three. [canon: A day in the life] Private driving by ordinary people is therefore shown as ordinary in 2036, in both L4 and the film. [derived: Lorraine and Dana drive themselves, and Loretta was expected to drive herself home today]
+- Lorraine, in L4's own vignette, drives to her mother's clinic in Riverdale at three. [canon: A day in the life] Private driving by ordinary people is therefore shown as ordinary in 2036, in both L4 and the film. [derived: Lorraine and Dana drive themselves, and Loretta drove herself to the clinic today]
 - Commercial driving still involves human drivers. [derived: The state, workforce or military says DOT screening pushes "drivers" toward a drug]
-- Look choices for the car, not world facts: dash glow and passing sodium; Alum Creek Drive in sodium and LED at dusk; engine, tyres, radio off for sound; a hand close-up on the wheel; cars, like phones and clothes, read as current and slightly worn. [look: film/grip-look.md — Image, Palette by place; Image, Saturation; Sound; Camera, Framing; Image, Era texture]
+- Look choices for the car, not world facts: dash glow and passing sodium; Alum Creek Drive in sodium and LED at dusk; engine, tyres, radio off for sound; a hand close-up on the wheel; cars, like phones and clothes, read as current and slightly worn. [look: film/grip-look.md — Image, Palette by place; Image, Saturation; Sound; Camera, Framing; Image, Era texture] Also look choices: December in Ohio is dark at 5:40 and dark again by the drive to the clinic, and Loretta is seen on a long lens from the clinic car park. [look: film/grip-look.md — Camera, Lenses]
 - Neither grip.md, grip-day.md nor L4 names a vehicle for Dana, so the canon gives no make, model, age, fuel, ownership status or degree of automation. [derived: absence in all three sources]
 - Optional prop if the film needs one: Dana drives an older car she bought used; it is older than Eli. [invented: contradicts nothing; adds no policy, drug, statistic or dated event]
 
@@ -160,20 +162,23 @@ Note, not a conflict: grip.md's Dana Pruitt shares a first name and town with L2
 
 - None in the request. Nothing in "how much does the world look like today, what are the cards like, what car does Dana drive" contradicts L4.md, grip.md or grip-day.md.
 - Removed from the previous version of this entry: the quoted Loretta sentence "because the gym is a drive away and Dana cannot take her: checkpoint day is roster day" and the derivation built on it. It is not in the current grip.md.
+- Script rulings 1, 2, 6, 7 and 8 add to the world and contradict nothing in L4.md; this version's earlier [invented] badge prop is now canon under ruling 1 and is retagged.
 
 ## Silent on
 
 - How the world looked in November 2026; L4 describes 2036 and dates events from 2027 on, nothing more.
 - Which "cards" the request means: insurance cards, payment or credit cards, government ID, playing cards. None is mentioned anywhere in canon.
-- Whether anyone scans a badge at the hub kiosk in Marisol's trailer; whether the kiosk badge in L4 is a physical card, what it looks like, what is printed on it, or whether it doubles as a hub access badge or payroll ID.
+- What the kiosk badge is: a plastic card, a fob or a phone; what it looks like and what is printed on it; whether, besides opening the cross-dock door, it also serves as payroll ID. (That Dana scans one, and that it opens the door, is now settled.)
 - Whether the 2036 kiosks print a receipt as the 2030 and 2032 kiosks did.
-- Whether Medicare screen results, PDC or kiosk weights are carried on any card, or only in plan portals.
+- Whether Medicare screen results, PDC or kiosk weights are carried on any card, or only in plan portals; whether the plan's portal on Dana's phone shows anything besides the first-miss premium (her kiosk weight, her PDC, the June date).
+- The dollar amount of the first-miss premium on Dana's phone: the script sets it, and no canon file states it.
 - What the logging cap looks like, who makes it, and whether the pens at the hub's pharmacy already log.
 - Whether the kiosk has any state other than green and red.
 - The date and content of the FTC consent orders (only their existence is stated).
 - Approval dates for CagriSema, amycretin, survodutide and MariTide.
 - Dana's car: make, model, age, fuel, ownership, loan, whether it has any driver assistance, where she parks it at the hub, how long the drive is from home to Rickenbacker or from the hub down Alum Creek Drive to Loretta's clinic.
-- Whether Loretta drives on days other than today; where Loretta's clinic is, and whether Loretta's own car is left there when Dana collects her.
+- Where Loretta's clinic is and how far it is from Dana's house; Loretta's car's make, model and age; how and when it comes home from the clinic lot after tonight; whether Loretta drives again after today.
+- Dana's house: anything beyond that it is hers, in Groveport, with a kitchen table.
 - Any change to roads, traffic lights, vehicles, housing or the town of Groveport outside the hub.
 - When the hub's humanoid robots arrived, how many there are, who makes them, or what they look like beyond the look document's "matte neutral shells".
 - Whether Dana Pruitt is related to Marlene Pruitt of the 2032 vignette.
