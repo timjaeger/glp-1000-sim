@@ -81,6 +81,9 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - Being over 65 with more than two years' use, she is subject to the Nov 2035 CMS rule: a grip-strength and chair-stand screen at six-monthly verification; a failed screen requires logged enrolment in prescribed resistance training or a 90-day pause. [derived] The rule is L4's, The state (generator's severity 6), Conditioning or surveillance; applying it to Loretta follows from her age and her four years on the benefit.
 - Today, at her six-monthly verification, she fails the grip and chair-stand screen: three chair stands where five were needed. [canon: grip.md, People]
 - It is her second failure: in June she managed four and passed on appeal with a coach's note; today there is no note, and the refusal has been building for six months. [canon: grip.md, People; Script rulings]
+- The June coach came with a clinic-run connected-dynamometer programme that took her for a few weeks and signed the note; over the summer it stopped taking Medicare patients, and the one thing that worked was taken away. [canon: grip.md, People; Script rulings, 11]
+- That is why there is a note in June and none in December, and why the only training route open to her today is the older-lifter gym slot nine weeks out. [canon: grip.md, Script rulings, 11]
+- A connected-dynamometer programme is one of L4's two named forms of logged resistance training. [derived] L4's Conditioning or surveillance: "connected dynamometer or gym check-ins".
 - The June failure was reversed on appeal; today's has not been, as of the film's end. [derived] grip.md gives the June appeal and says only that today there is no note; whether an appeal is attempted or open today is not said, so whether today's failure stands for good is not settled.
 - The appeal and the coach's note are grip.md's addition; L4's rule names only the two outcomes of a failed screen, logged resistance training or a 90-day pause. [derived] L4's Conditioning or surveillance describes no appeal step and does not exclude one.
 - She drove herself to the clinic today; her car stays in the clinic lot tonight. [canon: grip.md, People; Script rulings]
@@ -110,11 +113,12 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 ## 5. Marisol
 
 - Marisol, 50s. Clinic nurse at the cross-dock and Dana's friend of six years. Runs the kiosk weigh-ins and the lift-capacity re-certifications. On the drug herself and believes in it. [canon: grip.md, People]
-- She reads Dana's red before Dana does and says "First one's only money. June's the one." Later, by the kiosk, "It's a cap and a number. Just take it." [canon: grip.md, People]
+- She reads Dana's red before Dana does and says "First one's only money. June's the one." Later, by the kiosk, "Thirty's the ceiling. It's a number. Just take it." [canon: grip.md, People; Script rulings, 10]
 - She means the first line kindly. [canon: grip-day.md, the drive in]
 - "June's the one" means the cliff: the second miss that drops Dana from the drug tier. [canon: grip.md, Setting]
-- "A cap and a number" means the 30% premium cap: the worst case is a known number, so stop doing arithmetic; the line is about money, and Dana hears it that way. [canon: grip.md, People; Script rulings]
-- The portal's first-miss figure appears in the same beat as her line, but grip.md ties her "number" only to the cap, not to the portal. [derived] Script rulings 2 names the 30% cap; Fixed beats puts the portal figure in the same beat and says nothing more.
+- "Thirty" is the 30% premium cap: the worst case is a known number, so stop doing arithmetic; the line is about money and nothing else, and Dana hears it that way. [canon: grip.md, People; Script rulings, 2 and 10]
+- The line says the figure and calls it a ceiling, with no "cap" in it, so it cannot be heard as the pill cap; the pun is not in the film. [canon: grip.md, Script rulings, 10]
+- The portal's first-miss figure appears in the same beat as her line, but grip.md ties her "number" only to the cap, not to the portal. [derived] Script rulings 2 and 10 name the 30% cap; Fixed beats puts the portal figure in the same beat and says nothing more.
 - Her own grip is quietly going, and she signs her own re-certifications. [canon: grip.md, People]
 - Some warehouse employers add 'lift capacity' re-certification for medicated workers over 55 after injury claims. [canon: L4, The state (generator's severity 6), Workforce or military]
 - Grip-strength decline is measurable after 18 months in untrained users. [canon: L4, Safety ledger, Lean mass (muscle) loss and sarcopenia]
@@ -182,7 +186,7 @@ Citation key. [canon: L4, <heading>] is merged/L4.md. [canon: grip.md, <heading>
 - Which start "since it started" means for Loretta: the permanent benefit (Jan 2032) or the Bridge successor at $199 (Jan 2030).
 - Loretta's drug and dose, her weight, and whether she took any pause before this one.
 - What the appeal process is: who hears it, what a coach's note must say, and whether a second appeal was open to her today.
-- Who Loretta's June coach was, and why there is no note today.
+- The June programme's name, where it ran, who the coach was, and whether it closed or only dropped Medicare patients.
 - Loretta's car: make, model, age, and who fetches it from the clinic lot.
 - Loretta's clinic: its name, where in or near Groveport it is, and whether it is Medicare Advantage or Part D.
 - Marisol's exact age, her drug and route, whether her own plan is gated, whether she trains, and whether the hub's lift-capacity re-certification applies only to medicated workers over 55 as L4's general sentence has it.

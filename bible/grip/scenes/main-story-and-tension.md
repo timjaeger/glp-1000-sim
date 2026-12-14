@@ -56,15 +56,17 @@ At 2:50 the clinic calls: Loretta, 84, Dana's mother, on Medicare's $199 benefit
 
 It is her second failure: in June she managed four and passed on appeal with a coach's note; today there is no note, and the refusal has been building for six months. [canon: film/grip.md, People; Script rulings]
 
+The June coach came with a clinic-run connected-dynamometer programme that took her for a few weeks and signed the note; over the summer it stopped taking Medicare patients, and the one thing that worked was taken away. [canon: film/grip.md, People; Script rulings, 11]
+
 She drove herself to the clinic today, and her car stays in the clinic lot tonight. [canon: film/grip.md, People; Script rulings]
 
 The alternatives are logged resistance training at an older-lifter gym slot, nine weeks' wait and rides she would need, or a 90-day pause; she takes the pause, says on the phone, loud for the first time in four years, that she will not go back on, she is done being tested like a horse, and the aide will not let her drive herself home, so Dana collects her. [canon: film/grip.md, People]
 
-By the kiosk Dana does the arithmetic: her 30%, the June cliff, her mother off for good; Marisol says "It's a cap and a number. Just take it." [canon: film/grip.md, Fixed beats, in order]
+By the kiosk Dana does the arithmetic: her 30%, the June cliff, her mother off for good; Marisol says "Thirty's the ceiling. It's a number. Just take it." [canon: film/grip.md, Fixed beats, in order; Script rulings, 10]
 
 The plan's portal on her phone shows the first-miss premium as a dollar figure, once; it is the only dollar sum the film shows or speaks. [canon: film/grip.md, Fixed beats, in order; Script rulings]
 
-By "a cap and a number" Marisol means the 30% cap: the worst case is a known number, so stop doing arithmetic; the line is about money, and Dana hears it that way. [canon: film/grip.md, People; Script rulings]
+"Thirty" is the 30% cap: the worst case is a known number, so stop doing arithmetic; the line is about money and nothing else, and Dana hears it that way; it says the figure and calls it a ceiling, with no "cap" in it, so it cannot be heard as the pill cap. [canon: film/grip.md, People; Script rulings, 2 and 10]
 
 At 17:20 she overrides the roster to keep Trey, reason "output"; the portal accepts it and flags it upward; she unclips the exoskeleton on the floor and hangs it on the rack, and the hub logs the doffing to the second. [canon: film/grip.md, People; Fixed beats, in order; film/grip-day.md, paragraph 9]
 
@@ -132,7 +134,7 @@ That is L4's arithmetic too: fracture, fall and home-health costs land on Part A
 
 One dollar figure appears in the film, the first-miss premium on the plan's portal on Dana's phone; no other sum is spoken or shown. [canon: film/grip.md, Script rulings]
 
-Marisol's "a cap and a number" is the 30% premium cap, and the line is about money. [canon: film/grip.md, Script rulings]
+Marisol's "thirty" is the 30% premium cap, and the line is about money only. [canon: film/grip.md, Script rulings, 2 and 10]
 
 So the film prices one cost, the first-miss premium on the portal, and Marisol's known number is the cap that bounds it; the rest of the arithmetic, the June cliff and her mother's regain, stays in Dana's head, where grip-day.md says everyone in this world can do it. [derived] Script rulings 7 fixes the single figure and ruling 2 the line's meaning, and they are kept apart here; Setting's "up to the 30% cap" is what makes the cap the bound on the first-miss premium; grip-day.md paragraph 8 has Dana do the arithmetic "the way everyone in this world can do it in their heads".
 
@@ -145,6 +147,10 @@ The loudness Dana hears on the phone is therefore a change in her own house, not
 Loretta's pause is the option L4's own ledger attaches regain to, and grip.md sets two things beside it: the alternative, nine weeks' wait and the rides she would need, and her refusal to go back on, which it says has been building for six months, the span since the June pass on appeal with four stands and a coach's note. Calling these her grounds is this entry's reading. [derived] L4's Safety ledger lists mandated strength-screen pauses as a stop type under established weight regain; grip.md's People gives the wait, the rides, "she will not go back on", the June appeal and "the refusal has been building for six months". L4 does not weigh the pause against the training.
 
 Today there is no note, so what June's appeal bought her was six months, and the test came back. [derived] People: "In June she managed four and passed on appeal with a coach's note; today there is no note"; the screen is six-monthly (L4, The state).
+
+There is no note because the programme that produced it stopped taking Medicare patients over the summer; the route that worked is closed to her, and the one left is nine weeks out with rides she would need. [canon: film/grip.md, People; Script rulings, 11]
+
+So the missing note has a cause L4 can hold: a connected-dynamometer programme is one of L4's two forms of logged training, and L4 makes trainers qualified for older lifters the binding constraint on that training. Her refusal to go back on is grip.md's own and separate: "done being tested like a horse", building for six months. [derived] L4's Conditioning or surveillance names "connected dynamometer or gym check-ins"; Economy, fitness has prescribed-lifting enrolment doubling and trainers for older lifters as the binding constraint; grip.md supplies the programme's dropping of Medicare patients, which L4 does not state and does not exclude, and gives the refusal its own words in People.
 
 Grip is also what is quietly going in Marisol, who signs her own re-certifications. [canon: film/grip.md, People]
 
@@ -206,7 +212,7 @@ None hard. Checked:
 - Marisol's drug and route; whether her own plan is gated; whether she is over 55, the age L4 gives for lift-capacity re-certification of medicated workers; whether anyone but Marisol knows her grip is going.
 - Which clinic Loretta attends and who the aide is; whether she had any pause before today (June's failure ended in a pass on appeal, not a pause); whether she was screened at all in December 2035, the first six-monthly after the Nov 2035 rule.
 - The appeal process: who hears it, what a coach's note is and who may write one, whether an appeal is open to her today and whether one is attempted, and whether the June pass counted as a pass for the plan's records.
-- Who the coach was in June, where the coaching happened, and how a coach's note was obtained then when an older-lifter slot is nine weeks away now.
+- The June programme's name, where it ran, who the coach was, and whether it closed altogether or only dropped Medicare patients. (That it was a clinic-run connected-dynamometer programme, and that it stopped taking Medicare patients over the summer, is now settled.)
 - Why Loretta needs rides to a gym slot when she drove herself to the clinic today; why the aide will not let her drive home, and whether that is a one-day call or the end of her driving; when and by whom the car is collected from the lot.
 - Eli's father; Dana's history beyond "single"; how what Eli sees, his mother's shoulders, becomes "standing different" in his words, and what, if anything, is said after his line.
 - Dana's motive beyond The story in one line and "that is what a body is for"; the canon gives acts, not a speech.
