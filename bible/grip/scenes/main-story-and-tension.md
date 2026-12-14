@@ -1,6 +1,6 @@
 # Grip — the main story and the main tension
 
-Sources read, in order: merged/L4.md (full), film/grip.md (full), film/grip-day.md (full). bible/grip/ now holds one other accepted entry, places/look-of-2036-cards-and-danas-car.md; it is being refreshed separately and was not used as authority here. film/grip-look.md exists and was not read; it is not one of the story files this entry rests on. grip-day.md has no section headings, so its citations give the paragraph number. Refreshed 2026-12-05, replacing an entry accepted before the story files were rewritten.
+Sources read, in order: merged/L4.md (full), film/grip.md (full), film/grip-day.md (full). bible/grip/ holds two other accepted entries, people/main-characters.md and places/look-of-2036-cards-and-danas-car.md, refreshed alongside this one on 2026-12-14; neither was used as authority here. film/grip-look.md exists and was not read; it is not one of the story files this entry rests on. grip-day.md has no section headings, so its citations give the paragraph number. Refreshed 2026-12-05, replacing an entry accepted before the story files were rewritten; refreshed again 2026-12-14 against film/grip.md's new sections (The rest of the roster, Household, Script rulings) and its changed People bullets and Fixed beats.
 
 ## The main story
 
@@ -36,11 +36,15 @@ Dana Pruitt, 44, single, leads the eleven and wears the suit herself. [canon: fi
 
 She is on the daily pill, which she skips on weekends; her fills count as adherent, because the gate measures fills and kiosk weights, not doses. [canon: film/grip.md, People]
 
-At 5:40 the kiosk in Marisol's trailer reads 183.4, red, three pounds short of the weight her plan wanted from her today: her first miss, a premium up by as much as 30%, the drug coverage gone if she misses again in June. [canon: film/grip.md, People; film/grip-day.md, paragraph 1]
+At 5:40, in Marisol's trailer, Dana scans the badge that opens the cross-dock door at the kiosk and steps on. [canon: film/grip.md, Fixed beats, in order; Script rulings; film/grip-day.md, paragraph 1 for the trailer]
+
+The kiosk reads 183.4, red, three pounds short of the weight her plan wanted from her today: her first miss, a premium up by as much as 30%, the drug coverage gone if she misses again in June. [canon: film/grip.md, People; film/grip-day.md, paragraph 1]
 
 Marisol, 50s, clinic nurse at the cross-dock and Dana's friend of six years, runs the kiosk weigh-ins and the lift-capacity re-certifications, is on the drug herself and believes in it; she reads Dana's red before Dana does and says "First one's only money. June's the one." [canon: film/grip.md, People]
 
 Trey, 26, a loader, is off by choice and lifts, wears no exoskeleton by waiver, never enrolled in the drug coverage, gives "no reason" on the intake form every six months and pays the surcharge tier for it; his output is the highest on the floor, and the column reads his adherence as zero, labels him "inconsistent" and ranks him ninth of eleven. [canon: film/grip.md, People]
+
+Of the ten suited besides Trey, two are named: Carol Mestas, 51, ranked sixth at the start of the day, a lead's favourite who has done nothing wrong but climb in assist level, and Devon Hale, 33, ranked second, safely inside; the other eight are seen as a group at the exceptions lane and the lunch table, the column shows their numbers, and the film never learns their names. [canon: film/grip.md, The rest of the roster]
 
 At the break Dana tells him his output is the best on the floor and the column does not care, and he knows both. [canon: film/grip.md, Fixed beats, in order]
 
@@ -48,19 +52,33 @@ At lunch the suited eat protein bowls by the gram at one table and Trey eats a w
 
 He has bolted a bar and plates to the floor in the dead corner behind the charging bays and lifts there in the hub's dead hours; at two o'clock Dana finds him under the bar and watches longer than a lead should. [canon: film/grip.md, People; Fixed beats, in order]
 
-At 2:50 the clinic calls: Loretta, 84, Dana's mother, on Medicare's $199 benefit since it started, has failed the grip and chair-stand screen at her six-monthly verification, three chair stands where five were needed. [canon: film/grip.md, People; Fixed beats, in order]
+At 2:50 the clinic calls: Loretta, 84, Dana's mother, on Medicare's $199 benefit since it started, has failed the grip and chair-stand screen at her six-monthly verification, three chair stands where five were needed. [canon: film/grip.md, People; Fixed beats, in order; film/grip-day.md, paragraph 7 for the call]
+
+It is her second failure: in June she managed four and passed on appeal with a coach's note; today there is no note, and the refusal has been building for six months. [canon: film/grip.md, People; Script rulings]
+
+She drove herself to the clinic today, and her car stays in the clinic lot tonight. [canon: film/grip.md, People; Script rulings]
 
 The alternatives are logged resistance training at an older-lifter gym slot, nine weeks' wait and rides she would need, or a 90-day pause; she takes the pause, says on the phone, loud for the first time in four years, that she will not go back on, she is done being tested like a horse, and the aide will not let her drive herself home, so Dana collects her. [canon: film/grip.md, People]
 
 By the kiosk Dana does the arithmetic: her 30%, the June cliff, her mother off for good; Marisol says "It's a cap and a number. Just take it." [canon: film/grip.md, Fixed beats, in order]
 
+The plan's portal on her phone shows the first-miss premium as a dollar figure, once; it is the only dollar sum the film shows or speaks. [canon: film/grip.md, Fixed beats, in order; Script rulings]
+
+By "a cap and a number" Marisol means the 30% cap: the worst case is a known number, so stop doing arithmetic; the line is about money, and Dana hears it that way. [canon: film/grip.md, People; Script rulings]
+
 At 17:20 she overrides the roster to keep Trey, reason "output"; the portal accepts it and flags it upward; she unclips the exoskeleton on the floor and hangs it on the rack, and the hub logs the doffing to the second. [canon: film/grip.md, People; Fixed beats, in order; film/grip-day.md, paragraph 9]
+
+Trey moves into the six and Carol Mestas drops from sixth to seventh and out of the six; Dana knows the cost. [canon: film/grip.md, Fixed beats, in order; The rest of the roster; Script rulings]
 
 On Alum Creek Drive, on the way to collect her mother, she throws her pills out the car window at the third light. [canon: film/grip.md, People; Fixed beats, in order]
 
 Loretta's first words on the clinic bench are "Where's your suit?"; Dana says she left it, Loretta laughs, and they drive home with the radio on. [canon: film/grip.md, People; film/grip-day.md, paragraph 11]
 
+Home is Dana's house in Groveport, where Dana, Eli and Loretta live together; Loretta has lived with them since the benefit started, and the quiet made her easy to live with; the kitchen table is Dana's. [canon: film/grip.md, Household; Script rulings]
+
 At home Eli, 10, Dana's son and Loretta's grandson, who has never been on the drug, is not eligible until 12 and already asks about it, is at the kitchen table when the two women come home, and he says what he sees; Dana eats. [canon: film/grip.md, People; Fixed beats, in order]
+
+What he says is "You're standing different.", nothing about the drug, and it is the last line of the film. [canon: film/grip.md, People; Script rulings]
 
 The film ends at dinner, the first evening she is off it; whether she stays off is not shown. [canon: film/grip.md, People]
 
@@ -81,6 +99,10 @@ In L4, grip, posture and shoulder shape tell you a lot: 'lift calluses', a DEXA-
 The world reads those two bodies the way grip.md does. [derived] grip.md's broad shoulders and calluses, and its narrow shoulders and soft arms, are the descriptors L4 gives for the coached body and the 'pill body'; grip.md's "in the wider world his body reads as good insurance" is L4's 'she lifts' shorthand applied to Trey.
 
 So the first axis of the tension is between the body the gauges can score and the body that is alive: the suited are paid for while growing weaker, Trey is penalised while his output is the highest on the floor, and Dana is handed a column whose ranking her own eyes contradict, with an override she must log a reason for. [derived] Two bodies on the floor set against the Setting's rule that the cut comes from the steadiness column, which Dana can override with a logged reason.
+
+The override has a named cost: it puts Trey in the six by putting Carol Mestas, 51, out of it, a lead's favourite who has done nothing wrong but climb in assist level, and Dana knows the cost. [canon: film/grip.md, The rest of the roster]
+
+So the column's error and the column's victim are both on the floor: the body it cannot score and the body it scores faithfully downward. [derived] Carol's climb in assist level is the suited decline of Two bodies on the floor, read by the column as the Setting says it reads it; Trey's zero adherence is the unscoreable output of the same section; the override trades one for the other.
 
 The second axis is the gauge's gap, and its closing. L4's open tension: conditioning now runs on fills, weights and grip strength; because PDC counts fills, not doses, ≈27M holiday-takers are 'adherent' on paper; employers and CMS are starting to ask for dose-level data such as smart-pen logs and pill-bottle sensors, and dose-logging pens and pill caps are being rolled out, which will make dose holidays visible to payers. [canon: merged/L4.md, Open tensions at the end of the simulation]
 
@@ -108,9 +130,21 @@ Dana's arithmetic by the kiosk names what that costs her mother: regain, the fra
 
 That is L4's arithmetic too: fracture, fall and home-health costs land on Part A and Medicare Advantage medical budgets while the drug sits in Part D at a fixed $199. [canon: merged/L4.md, Economy (generator's severity 5); Open tensions at the end of the simulation]
 
+One dollar figure appears in the film, the first-miss premium on the plan's portal on Dana's phone; no other sum is spoken or shown. [canon: film/grip.md, Script rulings]
+
+Marisol's "a cap and a number" is the 30% premium cap, and the line is about money. [canon: film/grip.md, Script rulings]
+
+So the film prices one cost, the first-miss premium on the portal, and Marisol's known number is the cap that bounds it; the rest of the arithmetic, the June cliff and her mother's regain, stays in Dana's head, where grip-day.md says everyone in this world can do it. [derived] Script rulings 7 fixes the single figure and ruling 2 the line's meaning, and they are kept apart here; Setting's "up to the 30% cap" is what makes the cap the bound on the first-miss premium; grip-day.md paragraph 8 has Dana do the arithmetic "the way everyone in this world can do it in their heads".
+
 Loretta has loved the quiet for four years, and today she is loud for the first time in four years. [canon: film/grip.md, People]
 
-Loretta's pause is the option L4's own ledger attaches regain to, and grip.md gives her two grounds for it: the nine weeks and the rides, and the refusal to go back on. [derived] L4's Safety ledger lists mandated strength-screen pauses as a stop type under established weight regain; grip.md's People gives the wait, the rides and "she will not go back on". L4 does not weigh the pause against the training.
+She has lived with Dana and Eli since the benefit started, and the quiet made her easy to live with. [canon: film/grip.md, Household]
+
+The loudness Dana hears on the phone is therefore a change in her own house, not only in her mother. [derived] Household puts Loretta at Dana's table for the whole span of the quiet; People makes today the first loud day in four years.
+
+Loretta's pause is the option L4's own ledger attaches regain to, and grip.md sets two things beside it: the alternative, nine weeks' wait and the rides she would need, and her refusal to go back on, which it says has been building for six months, the span since the June pass on appeal with four stands and a coach's note. Calling these her grounds is this entry's reading. [derived] L4's Safety ledger lists mandated strength-screen pauses as a stop type under established weight regain; grip.md's People gives the wait, the rides, "she will not go back on", the June appeal and "the refusal has been building for six months". L4 does not weigh the pause against the training.
+
+Today there is no note, so what June's appeal bought her was six months, and the test came back. [derived] People: "In June she managed four and passed on appeal with a coach's note; today there is no note"; the screen is six-monthly (L4, The state).
 
 Grip is also what is quietly going in Marisol, who signs her own re-certifications. [canon: film/grip.md, People]
 
@@ -125,6 +159,10 @@ Grip, then, is what the world measures and what Dana lets go of: a logged overri
 The main tension, stated once: a woman who is adherent on paper, red on the scale and about to be measured by the dose, on the day her employer cuts its humans by a column that cannot score the highest output on the floor and her mother takes the pause and will not go back on, puts down the suit and the pill to find out who she is without it. [derived] Synthesis of The story in one line, Two bodies on the floor and the fixed beats with L4's open tensions on dose-level visibility and the strength-screen pause; "who she is without it" is grip.md's own phrase.
 
 Whether she stays off is not shown. [canon: film/grip.md, People]
+
+The film's last line is Eli's, "You're standing different.", and it says nothing about the drug. [canon: film/grip.md, People; Script rulings]
+
+The day's last reading is a child's, of posture, the thing L4 says a body now signals, and it is the one reading of the day with no column, kiosk or dynamometer behind it. [derived] L4's Body and culture: grip, posture and shoulder shape tell you a lot; grip.md's Script rulings 9 gives the line; grip-day.md paragraph 12 has Eli look at his mother's shoulders and his grandmother's colour.
 
 In L4, weight regain on discontinuation is established, and holidays create a new micro-cycling pattern that no one has studied. [canon: merged/L4.md, Safety ledger]
 
@@ -146,20 +184,31 @@ None hard. Checked:
 - Dana skips weekends and took the pill this Monday morning with restart nausea: L4's own prose (Lorraine Bell) contradicts itself on weekend skipping and was kept verbatim, not repaired; the film follows the Safety ledger's "restart nausea on Mondays". No conflict.
 - Trey "first to the Friday 'holiday menu'" on a day that is a Monday: a standing habit in Two bodies on the floor, not a beat of the day.
 - Dana, 44, with her mother at 84: no L4 figure bears on it.
+- Carol Mestas, 51, and Devon Hale, 33: ages and ranks only; no L4 figure bears on them. Carol's climb in assist level is the suited decline grip.md already describes.
+- Loretta's June appeal with four stands and a coach's note: L4's Nov 2035 rule says a failed screen requires logged resistance training or a 90-day pause and names no appeal; an appeal with a coach's note is a process detail L4 does not state and does not rule out. It adds no figure or date to L4 (June 2036 is a story date inside L4's six-monthly cycle).
+- Loretta driving herself to the clinic while needing rides to a gym slot: both are grip.md's; L4 is silent on either. Not a contradiction of canon, but the two sit oddly together (see Silent on).
+- The one dollar figure: Script rulings say the film shows the first-miss premium once and that figures the film shows are set by the script, not grip.md. This entry records no amount. Whatever the script sets must sit within L4's 30% cap on Dana's premium (L4, Events 2036-01); the ruling says nothing that breaks that.
+- Household in Groveport since the benefit started: adds a place to Loretta and a date to the household; consistent with the People bullet and with the soft "four years" tension already noted above, which stands unchanged.
+- Eli's last line names posture, which L4 lists among what the body signals; nothing in L4 bears on a ten-year-old saying it.
 
 ## Silent on
 
 - Which Monday of December 2036 the day is; the calendar date.
 - The hub's operator, Dana's plan and its administrator; whether the hub plan carries a tenure gate (≈40% of gated plans do) and how long Dana has been there (Marisol has been her friend six years; the canon does not call that her tenure).
-- The size of the flat non-user surcharge, the size of the in-band discount, and whether the surcharge and the 30% cap are measured from the same base.
-- Which daily pill Dana takes and its dose; her plan's target weight beyond "three pounds short" of 183.4; whether her prior checkpoints were all green.
+- The amount of the first-miss premium the portal shows (the script sets it; grip.md does not state it); the size of the flat non-user surcharge and of the in-band discount, which the film neither shows nor speaks; whether the surcharge and the 30% cap are measured from the same base.
+- Which daily pill Dana takes and its dose; her plan's target weight beyond "three pounds short" of 183.4.
+- Whether the badge scan at the kiosk logs the weigh-in to the hub's roster system as well as to the plan; whether it is what pins her row at the top of the column.
 - What Dana's own steadiness reads; her row is pinned at the top, unranked.
-- Whether the override of the roster survives the upward flag; who the other five kept are; who the five cut are; whether the displacement stipend reaches them.
+- Whether the override of the roster survives the upward flag; who the eight unnamed workers are (their start-of-day ranks follow by elimination from Devon second, Carol sixth and Trey ninth; if the cut follows column order apart from the override, the four kept are 1, 3, 4 and 5 and the four cut with Carol Mestas started at 7, 8, 10 and 11 [derived]; only the identities are open); whether the displacement stipend reaches the five; whether Carol learns why she dropped, and what Dana says to her, if anything.
+- Devon Hale beyond age and rank; what "safely inside" costs him in assist level.
 - Whether doffing the suit costs Dana a logged steadiness penalty as the waiver would; what happens to her premium and coverage after June; whether she ever signs the waiver.
 - What Trey does on weekends (he offers to tell her; she declines); his reasons for being off; whether he has ever taken the drug; whether he knows about the override.
 - Marisol's drug and route; whether her own plan is gated; whether she is over 55, the age L4 gives for lift-capacity re-certification of medicated workers; whether anyone but Marisol knows her grip is going.
-- Where Loretta lives, which clinic she attends, who the aide is; whether this is her first pause or first failed screen; whether she has a car of her own.
-- Eli's father; Dana's history beyond "single"; what Eli says at the table.
+- Which clinic Loretta attends and who the aide is; whether she had any pause before today (June's failure ended in a pass on appeal, not a pause); whether she was screened at all in December 2035, the first six-monthly after the Nov 2035 rule.
+- The appeal process: who hears it, what a coach's note is and who may write one, whether an appeal is open to her today and whether one is attempted, and whether the June pass counted as a pass for the plan's records.
+- Who the coach was in June, where the coaching happened, and how a coach's note was obtained then when an older-lifter slot is nine weeks away now.
+- Why Loretta needs rides to a gym slot when she drove herself to the clinic today; why the aide will not let her drive home, and whether that is a one-day call or the end of her driving; when and by whom the car is collected from the lot.
+- Eli's father; Dana's history beyond "single"; how what Eli sees, his mother's shoulders, becomes "standing different" in his words, and what, if anything, is said after his line.
 - Dana's motive beyond The story in one line and "that is what a body is for"; the canon gives acts, not a speech.
 - Whether anything logs the pills leaving the car; whether Dana stays off; what the logging caps do from January to the fill records of the ten suited.
 - Whether Dana Pruitt is related to Marlene Pruitt (L4, Step 3 · 2032 prose) or Marisol to the Marisol of the Step 4 · 2034 prose; the canon does not connect them.
